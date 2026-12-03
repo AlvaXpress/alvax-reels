@@ -10,7 +10,8 @@ const nPosted = existsSync('state/posted.json') ? JSON.parse(readFileSync('state
 const T = JSON.parse(readFileSync('scripts/reel-themes.json', 'utf8')).themes.length;
 const ti = (process.env.THEME ? Number(process.env.THEME) : nPosted) % T;
 const theme = cfg.themes[ti];
-const LANG = process.env.LANG_REEL || (Math.floor(nPosted / T) % 2 ? 'hi' : 'en');
+const LANGS = ['en', 'hi', 'kn'];   // English, Hindi, Kannada take turns
+const LANG = process.env.LANG_REEL || LANGS[Math.floor(nPosted / T) % LANGS.length];
 const music = cfg.tracks[ti % cfg.tracks.length];
 const FONT = ['/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', '/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf'].find(existsSync);
 const run = (c, a) => { const r = spawnSync(c, a, { encoding: 'utf8' }); if (r.status !== 0) throw new Error(`${c} failed (${r.status} ${r.error || ''}): ${String(r.stdout || "").slice(-160)} ${String(r.stderr || "").slice(-200)}`); return r.stdout; };
@@ -19,7 +20,7 @@ mkdirSync('out/tmp', { recursive: true });
 const [voice, rate] = cfg.voices[LANG];
 let haveVoice = process.env.NOVOICE !== '1';
 const heroes = JSON.parse(readFileSync('scripts/heroes.json', 'utf8'));
-const vi = Math.floor(nPosted / T);   // a different phrasing each time the theme comes round
+const vi = Math.floor(nPosted / T / LANGS.length);   // a different phrasing each time the theme comes round
 const pick = (v, k) => Array.isArray(v) ? v[k % v.length] : v;
 const scenes = [{ ...theme.scenes[0], ...heroes[nPosted % heroes.length] }, ...theme.scenes.slice(1), { end: true, say: cfg.endLines }].map(s => ({ ...s, line: pick(s.say[LANG], s.end ? nPosted : vi) }));
 run('python3', ['scripts/colorreel.py', String(ti), 'out/tmp', String(nPosted)]);

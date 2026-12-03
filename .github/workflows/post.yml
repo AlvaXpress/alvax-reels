@@ -15,6 +15,9 @@ on:
       only:
         description: 'fb = post to Facebook only (leave empty for both)'
         default: ''
+      lang:
+        description: 'Force the voice language: en, hi or kn. Leave empty for the rotation'
+        default: ''
 permissions:
   contents: write
 concurrency:
@@ -47,6 +50,7 @@ jobs:
           DRY_RUN: ${{ github.event.inputs.dry_run }}
           ONLY: ${{ github.event.inputs.only }}
           THEME: ${{ github.event.inputs.theme }}
+          LANG_REEL: ${{ github.event.inputs.lang }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
