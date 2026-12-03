@@ -1,34 +1,304 @@
 {
-  "tracks": ["assets/music/funk-it-up.mp3", "assets/music/summer-madness.mp3", "assets/music/avanti-happy.mp3"],
-  "voices": { "en": ["en-IN-PrabhatNeural", "+10%"], "hi": ["hi-IN-MadhurNeural", "+15%"] },
-  "musicVolume": 0.14,
-  "themes": [
-    { "name": "comfy-fit", "caption": "Comfort fit. Heavy cotton. Made to be worn all day. Which colour is yours?",
-      "scenes": [
-        { "img": "red", "big": "COMFORT FIT", "sub": "Soft fleece. Heavy cotton.", "zoom": { "max": 1.12, "cx": 0.5, "cy": 0.5 }, "say": { "en": "Meet the AlvaX hoodie. Soft fleece, heavy cotton, made to be worn all day.", "hi": "AlvaX ओवरसाइज़्ड हुडी। ड्रॉप शोल्डर, भारी कॉटन, पूरे दिन पहनने के लिए।" } },
-        { "img": "red", "big": "CLEAN AX PRINT", "sub": "Sharp. Soft. Lasting.", "zoom": { "max": 1.8, "cx": 0.7, "cy": 0.4 }, "say": { "en": "A sharp AX print that stays after every wash.", "hi": "हर धुलाई के बाद भी तीखा AX प्रिंट।" } },
-        { "img": "red", "big": "BIG POCKET", "sub": "Soft fleece inside.", "zoom": { "max": 1.6, "cx": 0.5, "cy": 0.7 }, "say": { "en": "A big front pocket and soft fleece inside.", "hi": "बड़ी फ्रंट पॉकेट और अंदर मुलायम फ्लीस।" } },
-        { "img": "black", "big": "ALSO IN BLACK", "sub": "And navy blue.", "zoom": { "max": 1.12, "cx": 0.5, "cy": 0.5 }, "say": { "en": "Also in black and navy blue.", "hi": "काले और नेवी ब्लू रंग में भी।" } } ] },
-    { "name": "pick-colour", "caption": "Red, black or navy? Pick your AlvaX hoodie.",
-      "scenes": [
-        { "img": "black", "big": "PICK YOUR COLOUR", "sub": "Three AlvaX classics.", "zoom": { "max": 1.12, "cx": 0.5, "cy": 0.5 }, "say": { "en": "Pick your colour. Three AlvaX classics.", "hi": "अपना रंग चुनिए। AlvaX के तीन क्लासिक।" } },
-        { "img": "red", "big": "RED", "sub": "Bold and loud.", "zoom": { "max": 1.12, "cx": 0.5, "cy": 0.5 }, "say": { "en": "Red, for when you want to stand out.", "hi": "लाल, जब आपको अलग दिखना हो।" } },
-        { "img": "navy", "big": "NAVY BLUE", "sub": "Cool and clean.", "zoom": { "max": 1.12, "cx": 0.5, "cy": 0.5 }, "say": { "en": "Navy blue, cool and clean.", "hi": "नेवी ब्लू, शांत और साफ़।" } },
-        { "img": "black", "big": "BLACK", "sub": "Goes with everything.", "zoom": { "max": 1.6, "cx": 0.7, "cy": 0.4 }, "say": { "en": "And black, which goes with everything.", "hi": "और काला, जो हर चीज़ के साथ चलता है।" } } ] },
-    { "name": "cod", "caption": "Pay when it arrives. Cash on Delivery on every AlvaX order.",
-      "scenes": [
-        { "img": "navy", "big": "PAY ON DELIVERY", "sub": "Cash on Delivery in India.", "zoom": { "max": 1.12, "cx": 0.5, "cy": 0.5 }, "say": { "en": "Love it first, pay later. Cash on Delivery across India.", "hi": "पहले देखिए, फिर पैसे दीजिए। पूरे भारत में कैश ऑन डिलीवरी।" } },
-        { "img": "navy", "big": "PRINTED TO ORDER", "sub": "Made fresh for you.", "zoom": { "max": 1.8, "cx": 0.7, "cy": 0.4 }, "say": { "en": "Every hoodie is printed fresh, just for you.", "hi": "हर हुडी सिर्फ़ आपके लिए नई प्रिंट होती है।" } },
-        { "img": "navy", "big": "DM TO ORDER", "sub": "Quick and simple.", "zoom": { "max": 1.12, "cx": 0.5, "cy": 0.5 }, "say": { "en": "Just send us a DM with your size and address.", "hi": "बस अपना साइज़ और पता DM कर दीजिए।" } } ] },
-    { "name": "winter", "caption": "Winter ready. Soft fleece inside, heavy cotton outside.",
-      "scenes": [
-        { "img": "black", "big": "WINTER READY", "sub": "Soft fleece inside.", "zoom": { "max": 1.12, "cx": 0.5, "cy": 0.5 }, "say": { "en": "Winter ready. Soft fleece inside and heavy cotton outside.", "hi": "सर्दी के लिए तैयार। अंदर मुलायम फ्लीस, बाहर भारी कॉटन।" } },
-        { "img": "black", "big": "BIG HOOD", "sub": "Warm and relaxed.", "zoom": { "max": 1.7, "cx": 0.5, "cy": 0.3 }, "say": { "en": "A roomy hood that keeps you warm.", "hi": "बड़ा हुड जो आपको गर्म रखे।" } },
-        { "img": "red", "big": "GIFT IT", "sub": "A hoodie he will love.", "zoom": { "max": 1.12, "cx": 0.5, "cy": 0.5 }, "say": { "en": "Also a great gift for a brother, friend or yourself.", "hi": "भाई, दोस्त या खुद के लिए बढ़िया तोहफ़ा।" } } ] },
-    { "name": "daily-wear", "caption": "From college to weekend. Wear it all day with AlvaX.",
-      "scenes": [
-        { "img": "red", "big": "WEAR IT ALL DAY", "sub": "College to weekend.", "zoom": { "max": 1.12, "cx": 0.5, "cy": 0.5 }, "say": { "en": "From college to the weekend, wear it all day.", "hi": "कॉलेज से वीकेंड तक, पूरे दिन पहनिए।" } },
-        { "img": "navy", "big": "RELAXED FIT", "sub": "Room to move.", "zoom": { "max": 1.12, "cx": 0.5, "cy": 0.5 }, "say": { "en": "A relaxed comfy fit, with room to move.", "hi": "आरामदायक ओवरसाइज़्ड फ़िट, खुलकर चलिए।" } },
-        { "img": "black", "big": "SIZES M TO XXL", "sub": "Find your fit.", "zoom": { "max": 1.12, "cx": 0.5, "cy": 0.5 }, "say": { "en": "Sizes from M to double XL. Find your fit.", "hi": "M से डबल XL तक साइज़। अपना फ़िट चुनिए।" } } ] }
+ "tracks": [
+  "assets/music/funk-it-up.mp3",
+  "assets/music/summer-madness.mp3",
+  "assets/music/avanti-happy.mp3"
+ ],
+ "voices": {
+  "en": [
+   "en-IN-PrabhatNeural",
+   "+10%"
+  ],
+  "hi": [
+   "hi-IN-MadhurNeural",
+   "+15%"
   ]
+ },
+ "musicVolume": 0.14,
+ "themes": [
+  {
+   "name": "comfy-fit",
+   "caption": "Comfort fit. Heavy cotton. Made to be worn all day. Which colour is yours?",
+   "scenes": [
+    {
+     "img": "red",
+     "big": "COMFORT FIT",
+     "sub": "Soft fleece. Heavy cotton.",
+     "zoom": {
+      "max": 1.12,
+      "cx": 0.5,
+      "cy": 0.5
+     },
+     "say": {
+      "en": "Meet the AlvaX hoodie. Soft fleece, heavy cotton, made to be worn all day.",
+      "hi": "AlvaX ओवरसाइज़्ड हुडी। ड्रॉप शोल्डर, भारी कॉटन, पूरे दिन पहनने के लिए।"
+     }
+    },
+    {
+     "img": "red",
+     "big": "CLEAN AX PRINT",
+     "sub": "Sharp. Soft. Lasting.",
+     "zoom": {
+      "max": 1.8,
+      "cx": 0.7,
+      "cy": 0.4
+     },
+     "say": {
+      "en": "A sharp AX print that stays after every wash.",
+      "hi": "हर धुलाई के बाद भी तीखा AX प्रिंट।"
+     }
+    },
+    {
+     "img": "red",
+     "big": "BIG POCKET",
+     "sub": "Soft fleece inside.",
+     "zoom": {
+      "max": 1.6,
+      "cx": 0.5,
+      "cy": 0.7
+     },
+     "say": {
+      "en": "A big front pocket and soft fleece inside.",
+      "hi": "बड़ी फ्रंट पॉकेट और अंदर मुलायम फ्लीस।"
+     }
+    },
+    {
+     "img": "black",
+     "big": "ALSO IN BLACK",
+     "sub": "And navy blue.",
+     "zoom": {
+      "max": 1.12,
+      "cx": 0.5,
+      "cy": 0.5
+     },
+     "say": {
+      "en": "Also in black and navy blue.",
+      "hi": "काले और नेवी ब्लू रंग में भी।"
+     }
+    }
+   ]
+  },
+  {
+   "name": "pick-colour",
+   "caption": "Red, black or navy? Pick your AlvaX hoodie.",
+   "scenes": [
+    {
+     "img": "black",
+     "big": "PICK YOUR COLOUR",
+     "sub": "Three AlvaX classics.",
+     "zoom": {
+      "max": 1.12,
+      "cx": 0.5,
+      "cy": 0.5
+     },
+     "say": {
+      "en": "Pick your colour. Three AlvaX classics.",
+      "hi": "अपना रंग चुनिए। AlvaX के तीन क्लासिक।"
+     }
+    },
+    {
+     "img": "red",
+     "big": "RED",
+     "sub": "Bold and loud.",
+     "zoom": {
+      "max": 1.12,
+      "cx": 0.5,
+      "cy": 0.5
+     },
+     "say": {
+      "en": "Red, for when you want to stand out.",
+      "hi": "लाल, जब आपको अलग दिखना हो।"
+     }
+    },
+    {
+     "img": "navy",
+     "big": "NAVY BLUE",
+     "sub": "Cool and clean.",
+     "zoom": {
+      "max": 1.12,
+      "cx": 0.5,
+      "cy": 0.5
+     },
+     "say": {
+      "en": "Navy blue, cool and clean.",
+      "hi": "नेवी ब्लू, शांत और साफ़।"
+     }
+    },
+    {
+     "img": "black",
+     "big": "BLACK",
+     "sub": "Goes with everything.",
+     "zoom": {
+      "max": 1.6,
+      "cx": 0.7,
+      "cy": 0.4
+     },
+     "say": {
+      "en": "And black, which goes with everything.",
+      "hi": "और काला, जो हर चीज़ के साथ चलता है।"
+     }
+    }
+   ]
+  },
+  {
+   "name": "cod",
+   "caption": "Pay when it arrives. Cash on Delivery on every AlvaX order.",
+   "scenes": [
+    {
+     "img": "navy",
+     "big": "PAY ON DELIVERY",
+     "sub": "Cash on Delivery in India.",
+     "zoom": {
+      "max": 1.12,
+      "cx": 0.5,
+      "cy": 0.5
+     },
+     "say": {
+      "en": "Love it first, pay later. Cash on Delivery across India.",
+      "hi": "पहले देखिए, फिर पैसे दीजिए। पूरे भारत में कैश ऑन डिलीवरी।"
+     }
+    },
+    {
+     "img": "navy",
+     "big": "PRINTED TO ORDER",
+     "sub": "Made fresh for you.",
+     "zoom": {
+      "max": 1.8,
+      "cx": 0.7,
+      "cy": 0.4
+     },
+     "say": {
+      "en": "Every hoodie is printed fresh, just for you.",
+      "hi": "हर हुडी सिर्फ़ आपके लिए नई प्रिंट होती है।"
+     }
+    },
+    {
+     "img": "navy",
+     "big": "DM TO ORDER",
+     "sub": "Quick and simple.",
+     "zoom": {
+      "max": 1.12,
+      "cx": 0.5,
+      "cy": 0.5
+     },
+     "say": {
+      "en": "Just send us a DM with your size and address.",
+      "hi": "बस अपना साइज़ और पता DM कर दीजिए।"
+     }
+    }
+   ]
+  },
+  {
+   "name": "winter",
+   "caption": "Winter ready. Soft fleece inside, heavy cotton outside.",
+   "scenes": [
+    {
+     "img": "black",
+     "big": "WINTER READY",
+     "sub": "Soft fleece inside.",
+     "zoom": {
+      "max": 1.12,
+      "cx": 0.5,
+      "cy": 0.5
+     },
+     "say": {
+      "en": "Winter ready. Soft fleece inside and heavy cotton outside.",
+      "hi": "सर्दी के लिए तैयार। अंदर मुलायम फ्लीस, बाहर भारी कॉटन।"
+     }
+    },
+    {
+     "img": "black",
+     "big": "BIG HOOD",
+     "sub": "Warm and relaxed.",
+     "zoom": {
+      "max": 1.7,
+      "cx": 0.5,
+      "cy": 0.3
+     },
+     "say": {
+      "en": "A roomy hood that keeps you warm.",
+      "hi": "बड़ा हुड जो आपको गर्म रखे।"
+     }
+    },
+    {
+     "img": "red",
+     "big": "GIFT IT",
+     "sub": "A hoodie he will love.",
+     "zoom": {
+      "max": 1.12,
+      "cx": 0.5,
+      "cy": 0.5
+     },
+     "say": {
+      "en": "Also a great gift for a brother, friend or yourself.",
+      "hi": "भाई, दोस्त या खुद के लिए बढ़िया तोहफ़ा।"
+     }
+    }
+   ]
+  },
+  {
+   "name": "daily-wear",
+   "caption": "From college to weekend. Wear it all day with AlvaX.",
+   "scenes": [
+    {
+     "img": "red",
+     "big": "WEAR IT ALL DAY",
+     "sub": "College to weekend.",
+     "zoom": {
+      "max": 1.12,
+      "cx": 0.5,
+      "cy": 0.5
+     },
+     "say": {
+      "en": "From college to the weekend, wear it all day.",
+      "hi": "कॉलेज से वीकेंड तक, पूरे दिन पहनिए।"
+     }
+    },
+    {
+     "img": "navy",
+     "big": "RELAXED FIT",
+     "sub": "Room to move.",
+     "zoom": {
+      "max": 1.12,
+      "cx": 0.5,
+      "cy": 0.5
+     },
+     "say": {
+      "en": "A relaxed comfy fit, with room to move.",
+      "hi": "आरामदायक ओवरसाइज़्ड फ़िट, खुलकर चलिए।"
+     }
+    },
+    {
+     "img": "black",
+     "big": "SIZES M TO XXL",
+     "sub": "Find your fit.",
+     "zoom": {
+      "max": 1.12,
+      "cx": 0.5,
+      "cy": 0.5
+     },
+     "say": {
+      "en": "Sizes from M to double XL. Find your fit.",
+      "hi": "M से डबल XL तक साइज़। अपना फ़िट चुनिए।"
+     }
+    }
+   ]
+  }
+ ],
+ "endLines": {
+  "en": [
+   "DM us on WhatsApp to order. AlvaX, made for you.",
+   "Follow AlvaX for new drops every day. DM to order.",
+   "Ready to order? Just send us a DM.",
+   "Customized for you and delivered across India. DM to order.",
+   "Message us on WhatsApp and we will help you pick."
+  ],
+  "hi": [
+   "ऑर्डर के लिए WhatsApp पर DM करें। AlvaX, आपके लिए।",
+   "रोज़ नए डिज़ाइन के लिए AlvaX को फॉलो करें। ऑर्डर के लिए DM करें।",
+   "ऑर्डर करना है? बस एक DM भेजिए।",
+   "आपके लिए कस्टमाइज़ और पूरे भारत में डिलीवरी। ऑर्डर के लिए DM करें।",
+   "WhatsApp पर मैसेज कीजिए, हम चुनने में मदद करेंगे।"
+  ]
+ }
 }

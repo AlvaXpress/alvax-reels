@@ -75,7 +75,17 @@ def scene(s, i, out):
     im.convert('RGB').save(f'{out}/scene-{i}.png')
 def endcard(i, out, pal):
     im = backdrop(pal[0], pal[1], 99); d = ImageDraw.Draw(im)
-    center(d, 'ALVAX', 430, f(B, 230), (255, 255, 255), stroke=4, sfill=(0, 0, 0)); d.rectangle((420, 700, 660, 712), fill=(255, 214, 10))
+    import os
+    if os.path.exists('assets/logo.png'):   # the real AlvaX logo, if it has been added
+        lg = Image.open('assets/logo.png').convert('RGBA'); lg.thumbnail((760, 300), Image.LANCZOS)
+        im.alpha_composite(lg, ((W - lg.width) // 2, 430 + (260 - lg.height) // 2)); d = ImageDraw.Draw(im)
+    else:
+        center(d, 'ALVAX', 430, f(B, 230), (255, 255, 255), stroke=4, sfill=(0, 0, 0))
+    d.rectangle((420, 700, 660, 712), fill=(255, 214, 10))
+    xs = 70
+    for c in ('maroon', 'ostee-navy-blue', 'jogger-black'):   # real product photos along the bottom
+        pr = Image.open(f'designs/cut/{c}.png').convert('RGBA'); pr.thumbnail((330, 330), Image.LANCZOS)
+        im.alpha_composite(pr, (xs + (330 - pr.width) // 2, 1500 + (330 - pr.height) // 2)); xs += 350
     center(d, "HOODIES  •  TEES  •  JOGGERS", 740, f(B, 46), (255, 255, 255))
     pill(d, (110, 880, 970, 1030), 75, (255, 214, 10)); center(d, 'DM TO ORDER', 905, f(B, 84), (25, 25, 35))
     pill(d, (110, 1070, 970, 1210), 70, (255, 255, 255)); center(d, 'CASH ON DELIVERY', 1098, f(B, 70), (200, 30, 60))

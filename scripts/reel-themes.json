@@ -21,8 +21,16 @@
      "ribbon": "#C2185B",
      "ribbon_text": "Print Your Style!",
      "say": {
-      "en": "New AlvaX hoodies. Customized for you, with Cash on Delivery across India.",
-      "hi": "AlvaX की नई हुडी। आपके लिए कस्टमाइज़्ड, और पूरे भारत में कैश ऑन डिलीवरी।"
+      "en": [
+       "New AlvaX hoodies, customized just for you.",
+       "Meet the new AlvaX Hoodie Pullover. Add your own print and make it yours.",
+       "Your hoodie, your design. AlvaX prints it for you."
+      ],
+      "hi": [
+       "AlvaX की नई हुडी, सिर्फ आपके लिए कस्टमाइज़्ड।",
+       "AlvaX हुडी पुलओवर। अपना प्रिंट लगवाइए और इसे अपना बनाइए।",
+       "आपकी हुडी, आपका डिज़ाइन। AlvaX प्रिंट करके देगा।"
+      ]
      }
     },
     {
@@ -38,8 +46,16 @@
      "ribbon": "#00796B",
      "ribbon_text": "Heavy. Soft. Warm.",
      "say": {
-      "en": "Premium cotton fleece, three hundred twenty GSM. Pre shrunk, bio washed, soft on your skin.",
-      "hi": "प्रीमियम कॉटन फ्लीस, तीन सौ बीस जीएसएम। प्री श्रंक और बायो वॉश्ड।"
+      "en": [
+       "Premium cotton fleece, three hundred twenty GSM. Pre shrunk, bio washed, soft on your skin.",
+       "Heavy three twenty GSM fleece. Pre shrunk, so it fits right after every wash.",
+       "Warm, soft and built to last. That is our three twenty GSM hoodie."
+      ],
+      "hi": [
+       "प्रीमियम कॉटन फ्लीस, तीन सौ बीस जीएसएम। प्री श्रंक और बायो वॉश्ड।",
+       "भारी तीन सौ बीस जीएसएम फ्लीस। प्री श्रंक, हर धुलाई के बाद सही फिट।",
+       "गर्म, मुलायम और टिकाऊ। यह है हमारी तीन सौ बीस जीएसएम हुडी।"
+      ]
      }
     },
     {
@@ -55,8 +71,16 @@
      "ribbon": "#1A237E",
      "ribbon_text": "Which One Is Yours?",
      "say": {
-      "en": "Our Hoodie Pullover comes in ten colours. Black, navy, maroon, olive, red and more. Pick the one you love.",
-      "hi": "हमारी हुडी पुलओवर दस रंगों में। काला, नेवी, मैरून, ऑलिव, लाल और भी। अपना रंग चुनिए।"
+      "en": [
+       "Our Hoodie Pullover comes in ten colours. Black, navy, maroon, olive, red and more. Pick the one you love.",
+       "Ten colours to choose from. Which one is yours?",
+       "From black to golden yellow, there is a hoodie for every mood."
+      ],
+      "hi": [
+       "हमारी हुडी पुलओवर दस रंगों में। काला, नेवी, मैरून, ऑलिव, लाल और भी। अपना रंग चुनिए।",
+       "चुनने के लिए दस रंग। आपका कौन सा है?",
+       "काले से सुनहरे पीले तक, हर मूड की हुडी।"
+      ]
      }
     },
     {
@@ -72,8 +96,16 @@
      "ribbon": "#1A237E",
      "ribbon_text": "Made Just For You!",
      "say": {
-      "en": "Want your own name or design? We print it exactly how you want.",
-      "hi": "अपना नाम या डिज़ाइन चाहिए? हम बिल्कुल वैसे ही प्रिंट करते हैं।"
+      "en": [
+       "Want your own name or design? We print it exactly how you want.",
+       "Your name, your logo, your idea. We print it for you.",
+       "Make it truly yours with a custom print."
+      ],
+      "hi": [
+       "अपना नाम या डिज़ाइन चाहिए? हम बिल्कुल वैसे ही प्रिंट करते हैं।",
+       "आपका नाम, आपका लोगो, आपका आइडिया। हम प्रिंट करेंगे।",
+       "कस्टम प्रिंट के साथ इसे सच में अपना बनाइए।"
+      ]
      }
     },
     {
@@ -89,8 +121,16 @@
      "ribbon": "#B71C1C",
      "ribbon_text": "Pay When It Arrives!",
      "say": {
-      "en": "No advance payment. Pay when your hoodie arrives at your door.",
-      "hi": "कोई एडवांस पेमेंट नहीं। हुडी घर पहुंचे तब पैसे दीजिए।"
+      "en": [
+       "No advance payment. Pay when your hoodie arrives at your door.",
+       "Order now and pay only when it reaches you.",
+       "Pay after you receive it. Simple as that."
+      ],
+      "hi": [
+       "कोई एडवांस पेमेंट नहीं। हुडी घर पहुंचे तब पैसे दीजिए।",
+       "अभी ऑर्डर कीजिए, पैसे घर पहुँचने पर दीजिए।",
+       "सामान मिलने के बाद पैसे दीजिए। बस इतना आसान।"
+      ]
      }
     }
    ]
@@ -116,8 +156,16 @@
      "ribbon": "#E65100",
      "ribbon_text": "Grab Yours Today!",
      "say": {
-      "en": "Hoodie season is here. Meet the new AlvaX hoodie, made for everyday comfort.",
-      "hi": "हुडी का मौसम आ गया है। AlvaX की नई हुडी, रोज़ के आराम के लिए।"
+      "en": [
+       "Hoodie season is here. Meet the new AlvaX hoodie, made for everyday comfort.",
+       "Hoodie season is here. Pick your favourite colour today.",
+       "Cosy days are coming. Meet the AlvaX Hoodie Pullover."
+      ],
+      "hi": [
+       "हुडी का मौसम आ गया है। AlvaX की नई हुडी, रोज़ के आराम के लिए।",
+       "हुडी का मौसम आ गया है। आज ही अपना पसंदीदा रंग चुनिए।",
+       "आरामदायक दिन आ रहे हैं। मिलिए AlvaX हुडी पुलओवर से।"
+      ]
      }
     },
     {
@@ -133,8 +181,16 @@
      "ribbon": "#283593",
      "ribbon_text": "Soft Inside. Strong Outside.",
      "say": {
-      "en": "Three hundred twenty GSM cotton fleece. Pre shrunk, so it keeps its fit wash after wash.",
-      "hi": "तीन सौ बीस जीएसएम कॉटन फ्लीस। प्री श्रंक, इसलिए हर धुलाई के बाद फिट वही।"
+      "en": [
+       "Three hundred twenty GSM cotton fleece. Pre shrunk, so it keeps its fit wash after wash.",
+       "Soft inside, strong outside. Three twenty GSM cotton fleece.",
+       "A hoodie that keeps its shape wash after wash."
+      ],
+      "hi": [
+       "तीन सौ बीस जीएसएम कॉटन फ्लीस। प्री श्रंक, इसलिए हर धुलाई के बाद फिट वही।",
+       "अंदर से मुलायम, बाहर से मज़बूत। तीन सौ बीस जीएसएम कॉटन फ्लीस।",
+       "ऐसी हुडी जो हर धुलाई के बाद अपना आकार बनाए रखती है।"
+      ]
      }
     },
     {
@@ -150,8 +206,16 @@
      "ribbon": "#00695C",
      "ribbon_text": "Add Your Own Design!",
      "say": {
-      "en": "Put your own name, logo or design on it. We print it just the way you want.",
-      "hi": "अपना नाम, लोगो या डिज़ाइन लगवाइए। हम बिल्कुल वैसे ही प्रिंट करेंगे।"
+      "en": [
+       "Put your own name, logo or design on it. We print it just the way you want.",
+       "Add your own name, logo or artwork. We will print it.",
+       "Want something different? Send us your design."
+      ],
+      "hi": [
+       "अपना नाम, लोगो या डिज़ाइन लगवाइए। हम बिल्कुल वैसे ही प्रिंट करेंगे।",
+       "अपना नाम, लोगो या आर्टवर्क लगवाइए। हम प्रिंट करेंगे।",
+       "कुछ अलग चाहिए? अपना डिज़ाइन हमें भेजिए।"
+      ]
      }
     },
     {
@@ -167,8 +231,16 @@
      "ribbon": "#AD1457",
      "ribbon_text": "No Advance Payment!",
      "say": {
-      "en": "Cash on Delivery across India. No advance payment, no worries.",
-      "hi": "पूरे भारत में कैश ऑन डिलीवरी। कोई एडवांस नहीं, कोई चिंता नहीं।"
+      "en": [
+       "Cash on Delivery across India. No advance payment, no worries.",
+       "Order today and pay only when it reaches your door.",
+       "No advance needed. Pay on delivery."
+      ],
+      "hi": [
+       "पूरे भारत में कैश ऑन डिलीवरी। कोई एडवांस नहीं, कोई चिंता नहीं।",
+       "आज ही ऑर्डर कीजिए, पैसे दरवाज़े पर दीजिए।",
+       "एडवांस की ज़रूरत नहीं। डिलीवरी पर पेमेंट कीजिए।"
+      ]
      }
     }
    ]
@@ -194,8 +266,16 @@
      "ribbon": "#C2185B",
      "ribbon_text": "Print Your Style!",
      "say": {
-      "en": "Meet the AlvaX men's range. Hoodies in premium three twenty GSM cotton fleece, customized with your own print.",
-      "hi": "AlvaX मेंस रेंज। प्रीमियम तीन सौ बीस जीएसएम कॉटन फ्लीस हुडी, आपके अपने प्रिंट के साथ।"
+      "en": [
+       "Meet the AlvaX men's range. Hoodies in premium three twenty GSM cotton fleece, customized with your own print.",
+       "Hoodies, tees and joggers. The full AlvaX men's range.",
+       "Everything a man needs, from hoodies to joggers."
+      ],
+      "hi": [
+       "AlvaX मेंस रेंज। प्रीमियम तीन सौ बीस जीएसएम कॉटन फ्लीस हुडी, आपके अपने प्रिंट के साथ।",
+       "हुडी, टीशर्ट और जॉगर्स। AlvaX की पूरी मेन्स रेंज।",
+       "हुडी से जॉगर्स तक, हर चीज़ जो आपको चाहिए।"
+      ]
      }
     },
     {
@@ -221,8 +301,16 @@
      "ribbon": "#00796B",
      "ribbon_text": "Relaxed. Bold. Yours.",
      "say": {
-      "en": "Oversized tees, one eighty GSM premium cotton. Seven colours to choose from.",
-      "hi": "ओवरसाइज़्ड टीशर्ट, एक सौ अस्सी जीएसएम प्रीमियम कॉटन। सात रंगों में।"
+      "en": [
+       "Oversized tees, one eighty GSM premium cotton. Seven colours to choose from.",
+       "Relaxed fit oversized tees in seven colours.",
+       "Soft, bold and comfortable. Oversized tees by AlvaX."
+      ],
+      "hi": [
+       "ओवरसाइज़्ड टीशर्ट, एक सौ अस्सी जीएसएम प्रीमियम कॉटन। सात रंगों में।",
+       "सात रंगों में रिलैक्स्ड फिट ओवरसाइज़्ड टीशर्ट।",
+       "मुलायम, बोल्ड और आरामदायक। AlvaX के ओवरसाइज़्ड टीशर्ट।"
+      ]
      }
     },
     {
@@ -248,8 +336,16 @@
      "ribbon": "#1A237E",
      "ribbon_text": "Every Day Essential!",
      "say": {
-      "en": "Men round neck tees, one eighty GSM, pre shrunk, in twenty six colours.",
-      "hi": "मेन्स राउंड नेक टीशर्ट, एक सौ अस्सी जीएसएम, प्री श्रंक, छब्बीस रंगों में।"
+      "en": [
+       "Men round neck tees, one eighty GSM, pre shrunk, in twenty six colours.",
+       "Round neck tees, pre shrunk, with twenty six colours to pick from.",
+       "Twenty six colours. One perfect tee for every day."
+      ],
+      "hi": [
+       "मेन्स राउंड नेक टीशर्ट, एक सौ अस्सी जीएसएम, प्री श्रंक, छब्बीस रंगों में।",
+       "राउंड नेक टीशर्ट, प्री श्रंक, चुनने के लिए छब्बीस रंग।",
+       "छब्बीस रंग। हर दिन के लिए एक परफेक्ट टीशर्ट।"
+      ]
      }
     },
     {
@@ -274,8 +370,16 @@
      "ribbon": "#6A1B9A",
      "ribbon_text": "Comfort On The Move!",
      "say": {
-      "en": "Joggers in two forty GSM cotton, with ribbed waist and cuffs. Black, navy, olive and grey.",
-      "hi": "दो सौ चालीस जीएसएम कॉटन जॉगर्स, रिब्ड वेस्ट और कफ। काला, नेवी, ऑलिव और ग्रे।"
+      "en": [
+       "Joggers in two forty GSM cotton, with ribbed waist and cuffs. Black, navy, olive and grey.",
+       "Ribbed waist, ribbed cuffs, soft cotton. Our joggers fit just right.",
+       "Joggers made for comfort, in four colours."
+      ],
+      "hi": [
+       "दो सौ चालीस जीएसएम कॉटन जॉगर्स, रिब्ड वेस्ट और कफ। काला, नेवी, ऑलिव और ग्रे।",
+       "रिब्ड वेस्ट, रिब्ड कफ, मुलायम कॉटन। हमारे जॉगर्स का फिट बिल्कुल सही।",
+       "आराम के लिए बने जॉगर्स, चार रंगों में।"
+      ]
      }
     },
     {
@@ -291,8 +395,16 @@
      "ribbon": "#B71C1C",
      "ribbon_text": "Cash On Delivery!",
      "say": {
-      "en": "Every piece can be customized. And you pay only when it arrives. Cash on Delivery across India.",
-      "hi": "हर पीस कस्टमाइज़ हो सकता है। और पैसे तभी दीजिए जब ऑर्डर पहुंचे। पूरे भारत में कैश ऑन डिलीवरी।"
+      "en": [
+       "Every piece can be customized. And you pay only when it arrives. Cash on Delivery across India.",
+       "Customize any piece, and pay only on delivery.",
+       "Order any piece with your own print. Pay when it arrives."
+      ],
+      "hi": [
+       "हर पीस कस्टमाइज़ हो सकता है। और पैसे तभी दीजिए जब ऑर्डर पहुंचे। पूरे भारत में कैश ऑन डिलीवरी।",
+       "कोई भी पीस कस्टमाइज़ कीजिए, पैसे डिलीवरी पर दीजिए।",
+       "अपने प्रिंट के साथ कोई भी पीस ऑर्डर कीजिए। पैसे आने पर दीजिए।"
+      ]
      }
     }
    ]
@@ -318,8 +430,16 @@
      "ribbon": "#C2185B",
      "ribbon_text": "Washed. Worn. Loved.",
      "say": {
-      "en": "New acid wash oversized tees from AlvaX. A vintage washed look, in black, maroon, navy and olive.",
-      "hi": "AlvaX के नए एसिड वॉश ओवरसाइज़्ड टीशर्ट। विंटेज वॉश लुक, काला, मैरून, नेवी और ऑलिव में।"
+      "en": [
+       "New acid wash oversized tees from AlvaX. A vintage washed look, in black, maroon, navy and olive.",
+       "A washed, vintage look. Acid wash oversized tees are here.",
+       "Black acid wash with a faded, lived in feel."
+      ],
+      "hi": [
+       "AlvaX के नए एसिड वॉश ओवरसाइज़्ड टीशर्ट। विंटेज वॉश लुक, काला, मैरून, नेवी और ऑलिव में।",
+       "धुला हुआ विंटेज लुक। एसिड वॉश ओवरसाइज़्ड टीशर्ट आ गए हैं।",
+       "काला एसिड वॉश, फेडेड और पुराना सा एहसास।"
+      ]
      },
      "box": [
       900,
@@ -339,8 +459,16 @@
      "ribbon": "#00796B",
      "ribbon_text": "Your Print. Your Style!",
      "say": {
-      "en": "Add your own name or design on it. We print it just the way you want.",
-      "hi": "अपना नाम या डिज़ाइन लगवाइए। हम बिल्कुल आपकी पसंद से प्रिंट करते हैं।"
+      "en": [
+       "Add your own name or design on it. We print it just the way you want.",
+       "Add your own design on a washed tee. We print it for you.",
+       "Your print on a vintage wash. Looks great."
+      ],
+      "hi": [
+       "अपना नाम या डिज़ाइन लगवाइए। हम बिल्कुल आपकी पसंद से प्रिंट करते हैं।",
+       "वॉश्ड टीशर्ट पर अपना डिज़ाइन लगवाइए। हम प्रिंट करेंगे।",
+       "विंटेज वॉश पर आपका प्रिंट। बहुत शानदार दिखता है।"
+      ]
      },
      "box": [
       900,
@@ -360,8 +488,16 @@
      "ribbon": "#1A237E",
      "ribbon_text": "Pick Your Colour!",
      "say": {
-      "en": "Round neck tees in twenty six colours. Pick yours.",
-      "hi": "राउंड नेक टीशर्ट छब्बीस रंगों में। अपना रंग चुनिए।"
+      "en": [
+       "Round neck tees in twenty six colours. Pick yours.",
+       "Twenty six colours in round neck tees. Which is yours?",
+       "Black, navy, red, yellow and many more. Choose your colour."
+      ],
+      "hi": [
+       "राउंड नेक टीशर्ट छब्बीस रंगों में। अपना रंग चुनिए।",
+       "राउंड नेक टीशर्ट छब्बीस रंगों में। आपका कौन सा है?",
+       "काला, नेवी, लाल, पीला और भी बहुत कुछ। अपना रंग चुनिए।"
+      ]
      },
      "grid": [
       "black",
@@ -399,8 +535,16 @@
      "ribbon": "#1A237E",
      "ribbon_text": "Pay When It Arrives!",
      "say": {
-      "en": "No advance payment. Pay when your order arrives at your door. Cash on Delivery across India.",
-      "hi": "कोई एडवांस नहीं। ऑर्डर घर पहुँचने पर पैसे दीजिए। पूरे भारत में कैश ऑन डिलीवरी।"
+      "en": [
+       "No advance payment. Pay when your order arrives at your door. Cash on Delivery across India.",
+       "Order now and pay only when it arrives.",
+       "No advance payment. Pay at your door."
+      ],
+      "hi": [
+       "कोई एडवांस नहीं। ऑर्डर घर पहुँचने पर पैसे दीजिए। पूरे भारत में कैश ऑन डिलीवरी।",
+       "अभी ऑर्डर कीजिए, पैसे आने पर दीजिए।",
+       "कोई एडवांस नहीं। दरवाज़े पर पेमेंट कीजिए।"
+      ]
      },
      "box": [
       900,

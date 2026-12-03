@@ -18,14 +18,16 @@ const dur = f => parseFloat(run('ffprobe', ['-v', 'error', '-show_entries', 'for
 mkdirSync('out/tmp', { recursive: true });
 const [voice, rate] = cfg.voices[LANG];
 let haveVoice = process.env.NOVOICE !== '1';
-const scenes = [...theme.scenes, { end: true, say: { en: 'Cash on Delivery across India. DM to order.', hi: 'पूरे भारत में कैश ऑन डिलीवरी। ऑर्डर के लिए DM करें।' } }];
+const vi = Math.floor(nPosted / T);   // a different phrasing each time the theme comes round
+const pick = (v, k) => Array.isArray(v) ? v[k % v.length] : v;
+const scenes = [...theme.scenes, { end: true, say: cfg.endLines }].map(s => ({ ...s, line: pick(s.say[LANG], s.end ? nPosted : vi) }));
 run('python3', ['scripts/colorreel.py', String(ti), 'out/tmp']);
 const parts = []; const vlist = [];
 scenes.forEach((s, i) => {
   let d = s.end ? 4 : 3.4, vf = null;
   if (haveVoice) {
     vf = `out/tmp/v${i}.mp3`;
-    const r = spawnSync('python3', ['scripts/tts.py', LANG, voice, rate, vf, s.say[LANG]], { encoding: 'utf8' });
+    const r = spawnSync('python3', ['scripts/tts.py', LANG, voice, rate, vf, s.line], { encoding: 'utf8' });
     const okFile = existsSync(vf) && statSync(vf).size > 1000;
     console.log(`voice ${i}: status ${r.status}, file ${okFile ? statSync(vf).size : 'missing'} ${String(r.stdout || "").slice(-160)} ${String(r.stderr || "").slice(-200)}`);
     if (r.status !== 0 || !okFile) { if (process.env.DRY_RUN === '1' || process.env.ALLOW_SILENT === '1') { console.log('::warning::Voice unavailable, silent preview.'); haveVoice = false; vf = null; } else throw new Error('Voice unavailable: not posting a silent reel, next run will retry.'); }
