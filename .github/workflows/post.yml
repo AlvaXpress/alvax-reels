@@ -30,7 +30,11 @@ jobs:
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: |
+          echo "IG token owner:"; curl -s "https://graph.facebook.com/v21.0/me?fields=name&access_token=$IG_TOKEN"; echo
+          echo "IG account:"; curl -s "https://graph.facebook.com/v21.0/$IG_USER_ID?fields=username&access_token=$IG_TOKEN"; echo
           echo "Token owner:"; curl -s "https://graph.facebook.com/v21.0/me?fields=id,name&access_token=$FB_PAGE_TOKEN"; echo
           echo "Expected page id: $FB_PAGE_ID"
           echo "Tasks on page:"; curl -s "https://graph.facebook.com/v21.0/$FB_PAGE_ID?fields=name,tasks&access_token=$FB_PAGE_TOKEN"; echo
