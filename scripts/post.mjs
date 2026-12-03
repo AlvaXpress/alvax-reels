@@ -19,7 +19,7 @@ const todo = clips.filter(f => !posted.some(p => p.clip === f));
 const pick = E.CLIP || todo[0];
 console.log(`Clips: ${clips.length} total, ${todo.length} waiting.`);
 const fallback = !pick;   // no clip waiting: make a promo reel from the hoodie scenes so the page never goes quiet
-if (fallback) { console.log('No clip waiting: making a promo reel from the hoodie scenes.'); sh('node', ['scripts/designreel.mjs']); }
+if (fallback) { console.log('No clip waiting: making a promo reel from the hoodie scenes.'); const dr = spawnSync('node', ['scripts/designreel.mjs'], { stdio: 'inherit' }); if (dr.status !== 0) throw new Error('Promo reel builder failed (see the log above)'); }
 const name = pick || 'promo-' + new Date().toISOString().slice(0, 13);
 if (todo.length <= 3) console.log(`::warning::Only ${todo.length} clip(s) left. Upload more soon.`);
 
