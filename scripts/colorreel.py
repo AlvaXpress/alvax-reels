@@ -20,6 +20,8 @@ def pill(d, xy, r, fill, outline=None, ow=0): d.rounded_rectangle(xy, r, fill=fi
 def starburst(cx, cy, r, pts=18, inner=0.82):
     return [(cx + (r if i % 2 == 0 else r * inner) * math.cos(math.pi * i / pts), cy + (r if i % 2 == 0 else r * inner) * math.sin(math.pi * i / pts)) for i in range(pts * 2)]
 def backdrop(c1, c2, seed):
+    import os
+    if os.path.exists('scripts/plain.flag'): return Image.new('RGBA', (W, H), (255, 255, 255, 255))   # plain white background
     im = gradient(c1, c2).convert('RGBA'); ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov); rnd = random.Random(seed)
     for _ in range(7):
         r = rnd.randint(120, 380); x = rnd.randint(-100, W + 100); y = rnd.randint(200, 1500); d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 255, 255, rnd.randint(14, 30)))
@@ -74,6 +76,8 @@ def scene(s, i, out):
     pill(d, (620, 1565, 1010, 1650), 43, (37, 211, 102, 255)); d.ellipse((642, 1583, 676, 1617), fill=(255, 255, 255, 255)); center(d, '89715 92040', 1582, f(B, 38), (255, 255, 255), cx=850)
     im.convert('RGB').save(f'{out}/scene-{i}.png')
 def endcard(i, out, pal):
+    import os
+    PL = os.path.exists('scripts/plain.flag'); TX = (25, 25, 35) if PL else (255, 255, 255)
     im = backdrop(pal[0], pal[1], 99); d = ImageDraw.Draw(im)
     import os
     if os.path.exists('assets/logo.png'):   # the real AlvaX logo, if it has been added
@@ -86,10 +90,10 @@ def endcard(i, out, pal):
     for c in ('maroon', 'ostee-navy-blue', 'jogger-black'):   # real product photos along the bottom
         pr = Image.open(f'designs/cut/{c}.png').convert('RGBA'); pr.thumbnail((330, 330), Image.LANCZOS)
         im.alpha_composite(pr, (xs + (330 - pr.width) // 2, 1500 + (330 - pr.height) // 2)); xs += 350
-    center(d, "HOODIES  •  TEES  •  JOGGERS", 740, f(B, 46), (255, 255, 255))
+    center(d, "HOODIES  •  TEES  •  JOGGERS", 740, f(B, 46), TX)
     pill(d, (110, 880, 970, 1030), 75, (255, 214, 10)); center(d, 'DM TO ORDER', 905, f(B, 84), (25, 25, 35))
-    pill(d, (110, 1070, 970, 1210), 70, (255, 255, 255)); center(d, 'CASH ON DELIVERY', 1098, f(B, 70), (200, 30, 60))
-    center(d, 'CUSTOMIZED PRINTS  •  ALL INDIA', 1260, f(B, 44), (255, 255, 255))
+    pill(d, (110, 1070, 970, 1210), 70, (255, 255, 255), outline=(200, 30, 60) if PL else None, ow=6); center(d, 'CASH ON DELIVERY', 1098, f(B, 70), (200, 30, 60))
+    center(d, 'CUSTOMIZED PRINTS  •  ALL INDIA', 1260, f(B, 44), TX)
     pill(d, (200, 1360, 880, 1460), 50, (37, 211, 102)); center(d, 'WhatsApp +91 89715 92040', 1380, f(B, 46), (255, 255, 255))
     im.convert('RGB').save(f'{out}/scene-{i}.png')
 if __name__ == '__main__':
