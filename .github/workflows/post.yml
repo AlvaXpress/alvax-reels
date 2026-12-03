@@ -2,8 +2,11 @@ name: Post AlvaX reel
 on:
   schedule:
     - cron: '0 7 * * *'     # 12:30 pm India
+    - cron: '40 7 * * *'    # backup (skipped if the reel already went out)
     - cron: '30 12 * * *'   # 6:00 pm India
+    - cron: '10 13 * * *'   # backup
     - cron: '30 15 * * *'   # 9:00 pm India
+    - cron: '10 16 * * *'   # backup
   workflow_dispatch:
     inputs:
       dry_run:
@@ -26,13 +29,13 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
       - name: Install tools (font and free voice)
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core >/dev/null
-          pip install --quiet edge-tts pillow gTTS
+          which ffmpeg >/dev/null || (timeout 200 sudo apt-get update -qq && timeout 200 sudo apt-get install -y --no-install-recommends ffmpeg >/dev/null) || true
+          for i in 1 2 3; do timeout 150 pip install --quiet edge-tts pillow gTTS && break || sleep 5; done
       - name: Check which token is saved (prints no secrets)
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}

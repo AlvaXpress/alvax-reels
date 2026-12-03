@@ -14,6 +14,9 @@ const sh = (cmd, args) => { const r = spawnSync(cmd, args, { encoding: 'utf8' })
 const missing = ['IG_USER_ID', 'IG_TOKEN', 'FB_PAGE_ID', 'FB_PAGE_TOKEN'].filter(k => !E[k]);
 if (!DRY && missing.length) { console.log('Not set up yet (missing secrets: ' + missing.join(', ') + '). Nothing posted.'); process.exit(0); }
 const posted = JSON.parse(readFileSync('state/posted.json', 'utf8'));
+const SKIP_MIN = 100;   // a backup timer exits if something already went out in the last 100 minutes
+const recent = (list) => { const l = list[list.length - 1]; return l && l.at && (Date.now() - Date.parse(l.at)) < SKIP_MIN * 60000; };
+if (E.GITHUB_EVENT_NAME === 'schedule' && recent(posted)) { console.log('A reel already went out in the last 100 minutes - nothing to do.'); process.exit(0); }
 const clips = readdirSync('clips').filter(f => /\.(mp4|mov)$/i.test(f)).sort();
 const todo = clips.filter(f => !posted.some(p => p.clip === f));
 const pick = E.CLIP || todo[0];

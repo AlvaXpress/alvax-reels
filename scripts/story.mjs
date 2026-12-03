@@ -8,6 +8,9 @@ const run = (c, a) => { const r = spawnSync(c, a, { encoding: 'utf8' }); if (r.s
 const cfg = JSON.parse(readFileSync('scripts/rotation.json', 'utf8'));
 const themes = JSON.parse(readFileSync('scripts/reel-themes.json', 'utf8')).themes;
 const done = existsSync('state/stories.json') ? JSON.parse(readFileSync('state/stories.json', 'utf8')) : [];
+const SKIP_MIN = 100;   // a backup timer exits if something already went out in the last 100 minutes
+const recent = (list) => { const l = list[list.length - 1]; return l && l.at && (Date.now() - Date.parse(l.at)) < SKIP_MIN * 60000; };
+if (E.GITHUB_EVENT_NAME === 'schedule' && recent(done)) { console.log('A story already went out in the last 100 minutes - nothing to do.'); process.exit(0); }
 const n = done.length, ti = (E.THEME ? Number(E.THEME) : n) % themes.length;
 const sceneCount = themes[ti].scenes.length, si = Math.floor(n / themes.length) % sceneCount;
 mkdirSync('out/tmp', { recursive: true });
