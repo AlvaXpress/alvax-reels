@@ -85,7 +85,7 @@ async function postFacebook() {
 }
 
 const rec = { clip: name, at: new Date().toISOString() };
-try { rec.ig = await postInstagram(); console.log('Instagram posted', rec.ig); } catch (e) { rec.igErr = String(e.message).slice(0, 300); console.log('::error::Instagram failed: ' + rec.igErr); }
+if (E.ONLY !== 'fb') try { rec.ig = await postInstagram(); console.log('Instagram posted', rec.ig); } catch (e) { rec.igErr = String(e.message).slice(0, 300); console.log('::error::Instagram failed: ' + rec.igErr); }
 try { rec.fb = await postFacebook(); console.log('Facebook posted', rec.fb); } catch (e) { rec.fbErr = String(e.message).slice(0, 300); console.log('::error::Facebook failed: ' + rec.fbErr); }
 // Mark as done only if at least one platform worked, so a total failure retries next run
 if (rec.ig || rec.fb) { posted.push(rec); writeFileSync('state/posted.json', JSON.stringify(posted, null, 1) + '\n'); }
