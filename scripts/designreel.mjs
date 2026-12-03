@@ -24,14 +24,14 @@ const scenes = [...theme.scenes, { end: true, say: cfg.endLines }].map(s => ({ .
 run('python3', ['scripts/colorreel.py', String(ti), 'out/tmp']);
 const parts = []; const vlist = [];
 scenes.forEach((s, i) => {
-  let d = s.end ? 4 : 3.4, vf = null;
+  let d = s.end ? 3 : 2.4, vf = null;
   if (haveVoice) {
     vf = `out/tmp/v${i}.mp3`;
-    const r = spawnSync('python3', ['scripts/tts.py', LANG, voice, rate, vf, s.line], { encoding: 'utf8' });
+    const r = spawnSync('python3', ['scripts/tts.py', LANG, voice, rate, vf, s.line], { encoding: 'utf8', env: { ...process.env, TTS_PITCH: cfg.pitch || '+0Hz' } });
     const okFile = existsSync(vf) && statSync(vf).size > 1000;
     console.log(`voice ${i}: status ${r.status}, file ${okFile ? statSync(vf).size : 'missing'} ${String(r.stdout || "").slice(-160)} ${String(r.stderr || "").slice(-200)}`);
     if (r.status !== 0 || !okFile) { if (process.env.DRY_RUN === '1' || process.env.ALLOW_SILENT === '1') { console.log('::warning::Voice unavailable, silent preview.'); haveVoice = false; vf = null; } else throw new Error('Voice unavailable: not posting a silent reel, next run will retry.'); }
-    else d = Math.max(d, dur(vf) + 0.4);
+    else d = Math.max(d, dur(vf) + 0.15);
   }
   const fr = Math.round(d * 30); const out = `out/tmp/s${i}.mp4`;
   const dirs = [`min(1.0+0.07*on/${fr},1.07)`, `max(1.07-0.07*on/${fr},1.0)`];
@@ -44,7 +44,7 @@ writeFileSync('out/tmp/v.txt', parts.map(p => `file '${p.replace('out/tmp/', '')
 run('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', 'out/tmp/v.txt', '-c', 'copy', 'out/tmp/video.mp4']);
 const total = dur('out/tmp/video.mp4');
 const inputs = ['-i', 'out/tmp/video.mp4', '-stream_loop', '-1', '-i', music]; const filt = []; const labels = []; let start = 0; let n = 2;
-vlist.forEach(v => { if (v.vf) { inputs.push('-i', v.vf); const ms = Math.round(start * 1000 + 200); filt.push(`[${n}:a]adelay=${ms}|${ms},volume=1.7[v${n}]`); labels.push(`[v${n}]`); n++; } start += v.d; });
+vlist.forEach(v => { if (v.vf) { inputs.push('-i', v.vf); const ms = Math.round(start * 1000 + 200); filt.push(`[${n}:a]adelay=${ms}|${ms},volume=2.0[v${n}]`); labels.push(`[v${n}]`); n++; } start += v.d; });
 filt.push(`[1:a]volume=${cfg.musicVolume},afade=t=out:st=${(total - 1.2).toFixed(2)}:d=1.2,atrim=0:${total.toFixed(2)}[m]`);
 filt.push(`[m]${labels.join('')}amix=inputs=${labels.length + 1}:duration=first:normalize=0[a]`);
 run('ffmpeg', ['-v', 'error', '-y', ...inputs, '-filter_complex', filt.join(';'), '-map', '0:v', '-map', '[a]', '-t', total.toFixed(2), '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', 'out/design-reel.mp4']);

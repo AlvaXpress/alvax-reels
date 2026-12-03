@@ -4,7 +4,7 @@ lang, voice, rate, out = sys.argv[1:5]; text = ' '.join(sys.argv[5:])
 def ok(): return os.path.exists(out) and os.path.getsize(out) > 1000
 async def edge():
     import edge_tts
-    await edge_tts.Communicate(text, voice, rate=rate).save(out)
+    await edge_tts.Communicate(text, voice, rate=rate, pitch=os.environ.get('TTS_PITCH', '+0Hz')).save(out)
 for attempt in range(3):
     try:
         asyncio.run(edge())
