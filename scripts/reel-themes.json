@@ -64,36 +64,36 @@
       255,
       255
      ],
-     "chip": "Pick Your Colour",
-     "badge": "8\nCOLOURS",
+     "chip": "Hoodie Pullover",
+     "badge": "10\nCOLOURS",
      "badge_col": "#4A148C",
      "ribbon": "#1A237E",
      "ribbon_text": "Which One Is Yours?",
      "say": {
-      "en": "Black, navy, maroon, olive, grey and more. Pick the colour you love.",
-      "hi": "काला, नेवी, मैरून, ऑलिव, ग्रे और भी रंग। अपना पसंदीदा रंग चुनिए।"
+      "en": "Our Hoodie Pullover comes in ten colours. Black, navy, maroon, olive, red and more. Pick the one you love.",
+      "hi": "हमारी हुडी पुलओवर दस रंगों में। काला, नेवी, मैरून, ऑलिव, लाल और भी। अपना रंग चुनिए।"
      }
     },
     {
-     "colour": "lavender",
+     "colour": "golden-yellow",
      "bg": [
       "#4776E6",
-      "#8E54E3"
+      "#8E54E4"
      ],
      "ax": [
-      60,
-      20,
-      110,
+      25,
+      25,
+      35,
       255
      ],
      "chip": "Your Design, Your Name",
      "badge": "CUSTOM\nPRINT",
-     "badge_col": "#D81B60",
-     "ribbon": "#6A1B9A",
+     "badge_col": "#E65100",
+     "ribbon": "#1A237E",
      "ribbon_text": "Made Just For You!",
      "say": {
       "en": "Want your own name or design? We print it exactly how you want.",
-      "hi": "अपना नाम या डिज़ाइन चाहिए? हम बिल्कुल आपके हिसाब से प्रिंट करते हैं।"
+      "hi": "अपना नाम या डिज़ाइन चाहिए? हम बिल्कुल वैसे ही प्रिंट करते हैं।"
      }
     },
     {
@@ -122,7 +122,7 @@
   },
   {
    "name": "daily-wear",
-   "caption": "Your new daily hoodie. 320 GSM cotton fleece, 8 colours, your own custom print. Cash on Delivery across India.",
+   "caption": "Hoodie Pullover, 320 GSM cotton fleece, 10 colours, your own custom print. Cash on Delivery across India.",
    "end_bg": [
     "#0f2027",
     "#2c5364"
@@ -270,14 +270,14 @@
       255,
       255
      ],
-     "chip": "Oversized T-Shirts",
+     "chip": "Oversized 180 GSM",
      "badge": "7\nCOLOURS",
      "badge_col": "#E65100",
      "ribbon": "#00796B",
      "ribbon_text": "Relaxed. Bold. Yours.",
      "say": {
-      "en": "Oversized t-shirts in premium cotton, bio washed and soft. Choose from seven colours.",
-      "hi": "प्रीमियम कॉटन के ओवरसाइज़्ड टी-शर्ट, बायो वॉश्ड और सॉफ्ट। सात रंगों में चुनिए।"
+      "en": "Oversized tees, one eighty GSM premium cotton. Seven colours to choose from.",
+      "hi": "ओवरसाइज़्ड टीशर्ट, एक सौ अस्सी जीएसएम प्रीमियम कॉटन। सात रंगों में।"
      }
     },
     {
@@ -302,14 +302,14 @@
       10,
       255
      ],
-     "chip": "Classic Crew Tees",
-     "badge": "PRE\nSHRUNK",
+     "chip": "Men Round Neck Tees",
+     "badge": "26\nCOLOURS",
      "badge_col": "#4A148C",
      "ribbon": "#1A237E",
      "ribbon_text": "Every Day Essential!",
      "say": {
-      "en": "Classic crew neck tees, one eighty GSM, pre shrunk with a ribbed neck that holds its shape.",
-      "hi": "क्लासिक क्रू नेक टी-शर्ट, एक सौ अस्सी जीएसएम, प्री श्रंक और शेप में रहने वाला रिब्ड नेक।"
+      "en": "Men round neck tees, one eighty GSM, pre shrunk, in twenty six colours.",
+      "hi": "मेन्स राउंड नेक टीशर्ट, एक सौ अस्सी जीएसएम, प्री श्रंक, छब्बीस रंगों में।"
      }
     },
     {
@@ -328,14 +328,14 @@
       "#8E54E3"
      ],
      "ax": null,
-     "chip": "Comfy Joggers",
-     "badge": "240\nGSM",
+     "chip": "Joggers 240 GSM",
+     "badge": "4\nCOLOURS",
      "badge_col": "#D81B60",
      "ribbon": "#6A1B9A",
      "ribbon_text": "Comfort On The Move!",
      "say": {
-      "en": "Soft joggers, two forty GSM cotton, with ribbed waist and cuffs for a clean fit.",
-      "hi": "मुलायम जॉगर्स, दो सौ चालीस जीएसएम कॉटन, रिब्ड वेस्ट और कफ के साथ।"
+      "en": "Joggers in two forty GSM cotton, with ribbed waist and cuffs. Black, navy, olive and grey.",
+      "hi": "दो सौ चालीस जीएसएम कॉटन जॉगर्स, रिब्ड वेस्ट और कफ। काला, नेवी, ऑलिव और ग्रे।"
      }
     },
     {
@@ -359,6 +359,123 @@
       "en": "Every piece can be customized. And you pay only when it arrives. Cash on Delivery across India.",
       "hi": "हर पीस कस्टमाइज़ हो सकता है। और पैसे तभी दीजिए जब ऑर्डर पहुंचे। पूरे भारत में कैश ऑन डिलीवरी।"
      }
+    }
+   ]
+  },
+  {
+   "name": "acid-wash",
+   "caption": "Acid Wash Oversized tees: a washed, vintage look. Customized with your print. Cash on Delivery across India.",
+   "end_bg": [
+    "#232526",
+    "#C2185B"
+   ],
+   "scenes": [
+    {
+     "colour": "acid-black",
+     "bg": [
+      "#FF512F",
+      "#DD2476"
+     ],
+     "ax": null,
+     "chip": "Acid Wash Oversized",
+     "badge": "VINTAGE\nWASH",
+     "badge_col": "#6A1B9A",
+     "ribbon": "#C2185B",
+     "ribbon_text": "Washed. Worn. Loved.",
+     "say": {
+      "en": "New acid wash oversized tees from AlvaX. A vintage washed look, in black, maroon, navy and olive.",
+      "hi": "AlvaX के नए एसिड वॉश ओवरसाइज़्ड टीशर्ट। विंटेज वॉश लुक, काला, मैरून, नेवी और ऑलिव में।"
+     },
+     "box": [
+      900,
+      920
+     ]
+    },
+    {
+     "colour": "acid-maroon",
+     "bg": [
+      "#11998E",
+      "#0B486B"
+     ],
+     "ax": null,
+     "chip": "Customized Prints",
+     "badge": "CUSTOM\nPRINT",
+     "badge_col": "#E65100",
+     "ribbon": "#00796B",
+     "ribbon_text": "Your Print. Your Style!",
+     "say": {
+      "en": "Add your own name or design on it. We print it just the way you want.",
+      "hi": "अपना नाम या डिज़ाइन लगवाइए। हम बिल्कुल आपकी पसंद से प्रिंट करते हैं।"
+     },
+     "box": [
+      900,
+      920
+     ]
+    },
+    {
+     "colour": "x",
+     "bg": [
+      "#4776E6",
+      "#8E54E4"
+     ],
+     "ax": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "chip": "Round Neck Tees",
+     "badge": "26\nCOLOURS",
+     "badge_col": "#E65100",
+     "ribbon": "#1A237E",
+     "ribbon_text": "Pick Your Colour!",
+     "say": {
+      "en": "Round neck tees in twenty six colours. Pick yours.",
+      "hi": "राउंड नेक टीशर्ट छब्बीस रंगों में। अपना रंग चुनिए।"
+     },
+     "grid": [
+      "black",
+      "navy-blue",
+      "maroon",
+      "olive-green",
+      "red",
+      "royal-blue",
+      "flamingo",
+      "golden-yellow",
+      "orange",
+      "purple",
+      "parrot-green",
+      "sky-blue-light",
+      "lavender",
+      "peach",
+      "pista",
+      "aqua-blue"
+     ],
+     "bpos": [
+      870,
+      1290
+     ]
+    },
+    {
+     "colour": "acid-black",
+     "bg": [
+      "#F7971E",
+      "#FF6A00"
+     ],
+     "ax": null,
+     "chip": "Pay On Delivery",
+     "badge": "COD\nAVAILABLE",
+     "badge_col": "#4A148C",
+     "ribbon": "#1A237E",
+     "ribbon_text": "Pay When It Arrives!",
+     "say": {
+      "en": "No advance payment. Pay when your order arrives at your door. Cash on Delivery across India.",
+      "hi": "कोई एडवांस नहीं। ऑर्डर घर पहुँचने पर पैसे दीजिए। पूरे भारत में कैश ऑन डिलीवरी।"
+     },
+     "box": [
+      900,
+      920
+     ]
     }
    ]
   }

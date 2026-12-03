@@ -40,10 +40,22 @@ def hoodie_layer(colour, scale_w, ax, box=None, pos=(0.60, 0.40), asz=0.17):
 def scene(s, i, out):
     pal = s['bg']; im = backdrop(pal[0], pal[1], i + 3); d = ImageDraw.Draw(im)
     # hoodie with shadow
-    hw = s.get('hw', 900); h = hoodie_layer(s['colour'], hw, s.get('ax'), s.get('box', (940, 1010)), s.get('apos', (0.5, 0.37)), s.get('asz', 0.15))
-    hx, hy = (W - h.width) // 2, 395 + s.get('dy', 30)
-    sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse((hx + 60, hy + h.height - 70, hx + h.width - 60, hy + h.height + 40), fill=(0, 0, 0, 120))
-    im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(26))); im.alpha_composite(h, (hx, hy)); d = ImageDraw.Draw(im)
+    if s.get('grid'):
+        cols = 4; cw = 250; gx = (W - cols * cw) // 2; gy = 395
+        for k, c in enumerate(s['grid']):
+            tile = Image.open(f'designs/cut/rn-{c}.png').convert('RGBA'); tile.thumbnail((cw - 14, cw - 14), Image.LANCZOS)
+            x = gx + (k % cols) * cw + (cw - tile.width) // 2; y = gy + (k // cols) * 250 + (250 - tile.height) // 2
+            sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse((x + 20, y + tile.height - 18, x + tile.width - 20, y + tile.height + 8), fill=(0, 0, 0, 110))
+            im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(8))); im.alpha_composite(tile, (x, y))
+        d = ImageDraw.Draw(im); h = None
+    else:
+        h = None
+    hw = s.get('hw', 900)
+    if not s.get('grid'): h = hoodie_layer(s['colour'], hw, s.get('ax'), s.get('box', (940, 1010)), s.get('apos', (0.5, 0.37)), s.get('asz', 0.15))
+    if h is not None:
+        hx, hy = (W - h.width) // 2, 395 + s.get('dy', 30)
+        sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse((hx + 60, hy + h.height - 70, hx + h.width - 60, hy + h.height + 40), fill=(0, 0, 0, 120))
+        im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(26))); im.alpha_composite(h, (hx, hy)); d = ImageDraw.Draw(im)
     # title chip
     ft = fit(d, s['chip'], B, 54, 880); tw = d.textlength(s['chip'], font=ft); pill(d, (W / 2 - tw / 2 - 48, 262, W / 2 + tw / 2 + 48, 360), 49, (255, 255, 255, 255)); center(d, s['chip'], 270, ft, (25, 25, 35))
     # starburst badge
