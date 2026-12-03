@@ -1,2 +1,4 @@
-out/
+designs/hoodie-*.png
+designs/scene-*.png
 node_modules/
+out/

@@ -1,0 +1,222 @@
+{
+ "themes": [
+  {
+   "name": "customized-cod",
+   "caption": "Customized hoodies, printed for you. Soft 320 GSM cotton fleece, pre-shrunk. Pay when it arrives: Cash on Delivery across India.",
+   "end_bg": [
+    "#1b1464",
+    "#c2185b"
+   ],
+   "scenes": [
+    {
+     "colour": "black",
+     "bg": [
+      "#FF512F",
+      "#DD2476"
+     ],
+     "ax": [
+      255,
+      214,
+      10,
+      255
+     ],
+     "chip": "Customized Hoodies",
+     "badge": "CASH ON\nDELIVERY",
+     "badge_col": "#6A1B9A",
+     "ribbon": "#C2185B",
+     "ribbon_text": "Print Your Style!",
+     "say": {
+      "en": "New AlvaX hoodies. Customized for you, with Cash on Delivery across India.",
+      "hi": "AlvaX की नई हुडी। आपके लिए कस्टमाइज़्ड, और पूरे भारत में कैश ऑन डिलीवरी।"
+     }
+    },
+    {
+     "colour": "red",
+     "bg": [
+      "#11998E",
+      "#0B486B"
+     ],
+     "ax": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "chip": "Soft 320 GSM Fleece",
+     "badge": "PRE\nSHRUNK",
+     "badge_col": "#E65100",
+     "ribbon": "#00796B",
+     "ribbon_text": "Heavy. Soft. Warm.",
+     "say": {
+      "en": "Premium cotton fleece, three hundred twenty GSM. Pre shrunk, bio washed, soft on your skin.",
+      "hi": "प्रीमियम कॉटन फ्लीस, तीन सौ बीस जीएसएम। प्री श्रंक और बायो वॉश्ड।"
+     }
+    },
+    {
+     "colour": "navy-blue",
+     "bg": [
+      "#F7971E",
+      "#FF6A00"
+     ],
+     "ax": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "chip": "Pick Your Colour",
+     "badge": "8\nCOLOURS",
+     "badge_col": "#4A148C",
+     "ribbon": "#1A237E",
+     "ribbon_text": "Which One Is Yours?",
+     "say": {
+      "en": "Black, navy, maroon, olive, grey and more. Pick the colour you love.",
+      "hi": "काला, नेवी, मैरून, ऑलिव, ग्रे और भी रंग। अपना पसंदीदा रंग चुनिए।"
+     }
+    },
+    {
+     "colour": "lavender",
+     "bg": [
+      "#4776E6",
+      "#8E54E3"
+     ],
+     "ax": [
+      60,
+      20,
+      110,
+      255
+     ],
+     "chip": "Your Design, Your Name",
+     "badge": "CUSTOM\nPRINT",
+     "badge_col": "#D81B60",
+     "ribbon": "#6A1B9A",
+     "ribbon_text": "Made Just For You!",
+     "say": {
+      "en": "Want your own name or design? We print it exactly how you want.",
+      "hi": "अपना नाम या डिज़ाइन चाहिए? हम बिल्कुल आपके हिसाब से प्रिंट करते हैं।"
+     }
+    },
+    {
+     "colour": "olive-green",
+     "bg": [
+      "#FC466B",
+      "#3F5EFB"
+     ],
+     "ax": [
+      255,
+      214,
+      10,
+      255
+     ],
+     "chip": "Pay On Delivery",
+     "badge": "COD\nAVAILABLE",
+     "badge_col": "#2E7D32",
+     "ribbon": "#B71C1C",
+     "ribbon_text": "Pay When It Arrives!",
+     "say": {
+      "en": "No advance payment. Pay when your hoodie arrives at your door.",
+      "hi": "कोई एडवांस पेमेंट नहीं। हुडी घर पहुंचे तब पैसे दीजिए।"
+     }
+    }
+   ]
+  },
+  {
+   "name": "daily-wear",
+   "caption": "Your new daily hoodie. 320 GSM cotton fleece, 8 colours, your own custom print. Cash on Delivery across India.",
+   "end_bg": [
+    "#0f2027",
+    "#2c5364"
+   ],
+   "scenes": [
+    {
+     "colour": "melange-grey",
+     "bg": [
+      "#F7971E",
+      "#FFD200"
+     ],
+     "ax": [
+      30,
+      30,
+      40,
+      255
+     ],
+     "chip": "Hoodie Season Is Here",
+     "badge": "NEW\nDROP",
+     "badge_col": "#D81B60",
+     "ribbon": "#E65100",
+     "ribbon_text": "Grab Yours Today!",
+     "say": {
+      "en": "Hoodie season is here. Meet the new AlvaX hoodie, made for everyday comfort.",
+      "hi": "हुडी का मौसम आ गया है। AlvaX की नई हुडी, रोज़ के आराम के लिए।"
+     }
+    },
+    {
+     "colour": "petrol-blue",
+     "bg": [
+      "#FC466B",
+      "#3F5EFB"
+     ],
+     "ax": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "chip": "Premium Cotton Fleece",
+     "badge": "320\nGSM",
+     "badge_col": "#FF6F00",
+     "ribbon": "#283593",
+     "ribbon_text": "Soft Inside. Strong Outside.",
+     "say": {
+      "en": "Three hundred twenty GSM cotton fleece. Pre shrunk, so it keeps its fit wash after wash.",
+      "hi": "तीन सौ बीस जीएसएम कॉटन फ्लीस। प्री श्रंक, इसलिए हर धुलाई के बाद फिट वही।"
+     }
+    },
+    {
+     "colour": "maroon",
+     "bg": [
+      "#11998E",
+      "#38EF7D"
+     ],
+     "ax": [
+      255,
+      214,
+      10,
+      255
+     ],
+     "chip": "Customized For You",
+     "badge": "CUSTOM\nPRINT",
+     "badge_col": "#6A1B9A",
+     "ribbon": "#00695C",
+     "ribbon_text": "Add Your Own Design!",
+     "say": {
+      "en": "Put your own name, logo or design on it. We print it just the way you want.",
+      "hi": "अपना नाम, लोगो या डिज़ाइन लगवाइए। हम बिल्कुल वैसे ही प्रिंट करेंगे।"
+     }
+    },
+    {
+     "colour": "black",
+     "bg": [
+      "#4776E6",
+      "#8E54E3"
+     ],
+     "ax": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "chip": "Pay When It Arrives",
+     "badge": "CASH ON\nDELIVERY",
+     "badge_col": "#E65100",
+     "ribbon": "#AD1457",
+     "ribbon_text": "No Advance Payment!",
+     "say": {
+      "en": "Cash on Delivery across India. No advance payment, no worries.",
+      "hi": "पूरे भारत में कैश ऑन डिलीवरी। कोई एडवांस नहीं, कोई चिंता नहीं।"
+     }
+    }
+   ]
+  }
+ ]
+}

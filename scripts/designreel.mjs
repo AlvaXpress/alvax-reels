@@ -3,6 +3,7 @@
 import { spawnSync } from 'node:child_process';
 import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync } from 'node:fs';
 const cfg = JSON.parse(readFileSync('scripts/rotation.json', 'utf8'));
+cfg.themes = JSON.parse(readFileSync('scripts/reel-themes.json', 'utf8')).themes;
 const brand = JSON.parse(readFileSync('captions.json', 'utf8'));
 const day = Math.floor(Date.now() / 864e5);
 const ti = (process.env.THEME !== undefined ? Number(process.env.THEME) : day) % cfg.themes.length;
@@ -16,6 +17,7 @@ mkdirSync('out/tmp', { recursive: true });
 const [voice, rate] = cfg.voices[LANG];
 let haveVoice = process.env.NOVOICE !== '1';
 const scenes = [...theme.scenes, { end: true, say: { en: 'Cash on Delivery across India. DM to order.', hi: 'पूरे भारत में कैश ऑन डिलीवरी। ऑर्डर के लिए DM करें।' } }];
+run('python3', ['scripts/colorreel.py', String(ti), 'out/tmp']);
 const parts = []; const vlist = [];
 scenes.forEach((s, i) => {
   let d = s.end ? 4 : 3.4, vf = null;
@@ -28,17 +30,9 @@ scenes.forEach((s, i) => {
     else d = Math.max(d, dur(vf) + 0.6);
   }
   const fr = Math.round(d * 30); const out = `out/tmp/s${i}.mp4`;
-  const fade = `alpha='min(1,t/0.4)'`;
-  const t = (txt, size, y, col, box) => { const sz = Math.min(size, Math.floor(980 / (txt.length * 0.69))); return `drawtext=fontfile=${FONT}:text='${txt}':fontsize=${sz}:fontcolor=${col}:x=(w-text_w)/2:y=${y}:${fade}` + (box ? ':box=1:boxcolor=0xF4F1EA@0.9:boxborderw=26' : ''); };
-  let args, vfx;
-  if (s.end) {
-    args = ['-f', 'lavfi', '-i', `color=c=0x111111:s=1080x1920:r=30:d=${d}`];
-    vfx = [t('ALVAX', 190, 640, 'white'), 'drawbox=x=420:y=880:w=240:h=8:color=0xC9A66B:t=fill', t('DM TO ORDER', 84, 960, 'white'), t('CASH ON DELIVERY', 54, 1090, '0xC9A66B'), t('WhatsApp +91 89715 92040', 42, 1230, 'white')].join(',');
-  } else {
-    const z = s.zoom || { max: 1.12, cx: 0.5, cy: 0.5 };
-    args = ['-loop', '1', '-t', String(d), '-i', `designs/scene-${s.img}.png`];
-    vfx = `scale=1620:2880,zoompan=z='min(1.0+${z.max - 1}*on/${fr},${z.max})':x='max(0,min(iw-iw/zoom,iw*${z.cx}-iw/zoom/2))':y='max(0,min(ih-ih/zoom,ih*${z.cy}-ih/zoom/2))':d=${fr}:s=1080x1920:fps=30,` + [t(s.big, 88, 230, '0x171717', 1), t(s.sub, 56, 1560, '0x171717', 1)].join(',');
-  }
+  const dirs = [`min(1.0+0.07*on/${fr},1.07)`, `max(1.07-0.07*on/${fr},1.0)`];
+  const args = ['-loop', '1', '-t', String(d), '-i', `out/tmp/scene-${i}.png`];
+  const vfx = `scale=1620:2880,zoompan=z='${dirs[i % 2]}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=${fr}:s=1080x1920:fps=30`;
   run('ffmpeg', ['-v', 'error', '-y', ...args, '-vf', vfx, '-t', String(d), '-r', '30', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-pix_fmt', 'yuv420p', '-an', out]);
   parts.push(out); vlist.push({ vf, d });
 });
