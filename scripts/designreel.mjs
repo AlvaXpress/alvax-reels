@@ -6,7 +6,7 @@ const cfg = JSON.parse(readFileSync('scripts/rotation.json', 'utf8'));
 cfg.themes = JSON.parse(readFileSync('scripts/reel-themes.json', 'utf8')).themes;
 const brand = JSON.parse(readFileSync('captions.json', 'utf8'));
 const day = Math.floor(Date.now() / 864e5);
-const ti = (process.env.THEME !== undefined ? Number(process.env.THEME) : day) % cfg.themes.length;
+const ti = (process.env.THEME ? Number(process.env.THEME) : day) % cfg.themes.length;
 const theme = cfg.themes[ti];
 const LANG = process.env.LANG_REEL || (day % 2 ? 'hi' : 'en');
 const music = cfg.tracks[ti % cfg.tracks.length];

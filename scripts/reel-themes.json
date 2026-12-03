@@ -217,6 +217,150 @@
      }
     }
    ]
+  },
+  {
+   "name": "mens-range",
+   "caption": "The full AlvaX men's range: hoodies, oversized tees, crew tees and joggers. Customized with your own print. Cash on Delivery across India.",
+   "end_bg": [
+    "#1b1464",
+    "#00897b"
+   ],
+   "scenes": [
+    {
+     "colour": "black",
+     "bg": [
+      "#FF512F",
+      "#DD2476"
+     ],
+     "ax": [
+      255,
+      214,
+      10,
+      255
+     ],
+     "chip": "Customized Hoodies",
+     "badge": "320\nGSM",
+     "badge_col": "#6A1B9A",
+     "ribbon": "#C2185B",
+     "ribbon_text": "Print Your Style!",
+     "say": {
+      "en": "Meet the AlvaX men's range. Hoodies in premium three twenty GSM cotton fleece, customized with your own print.",
+      "hi": "AlvaX मेंस रेंज। प्रीमियम तीन सौ बीस जीएसएम कॉटन फ्लीस हुडी, आपके अपने प्रिंट के साथ।"
+     }
+    },
+    {
+     "colour": "ostee-olive-green",
+     "box": [
+      940,
+      1010
+     ],
+     "dy": 60,
+     "apos": [
+      0.5,
+      0.26
+     ],
+     "asz": 0.2,
+     "bg": [
+      "#11998E",
+      "#0B486B"
+     ],
+     "ax": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "chip": "Oversized T-Shirts",
+     "badge": "7\nCOLOURS",
+     "badge_col": "#E65100",
+     "ribbon": "#00796B",
+     "ribbon_text": "Relaxed. Bold. Yours.",
+     "say": {
+      "en": "Oversized t-shirts in premium cotton, bio washed and soft. Choose from seven colours.",
+      "hi": "प्रीमियम कॉटन के ओवरसाइज़्ड टी-शर्ट, बायो वॉश्ड और सॉफ्ट। सात रंगों में चुनिए।"
+     }
+    },
+    {
+     "colour": "crew-black",
+     "box": [
+      960,
+      1020
+     ],
+     "dy": 50,
+     "apos": [
+      0.5,
+      0.28
+     ],
+     "asz": 0.17,
+     "bg": [
+      "#F7971E",
+      "#FF6A00"
+     ],
+     "ax": [
+      255,
+      214,
+      10,
+      255
+     ],
+     "chip": "Classic Crew Tees",
+     "badge": "PRE\nSHRUNK",
+     "badge_col": "#4A148C",
+     "ribbon": "#1A237E",
+     "ribbon_text": "Every Day Essential!",
+     "say": {
+      "en": "Classic crew neck tees, one eighty GSM, pre shrunk with a ribbed neck that holds its shape.",
+      "hi": "क्लासिक क्रू नेक टी-शर्ट, एक सौ अस्सी जीएसएम, प्री श्रंक और शेप में रहने वाला रिब्ड नेक।"
+     }
+    },
+    {
+     "colour": "jogger-navy",
+     "box": [
+      560,
+      1060
+     ],
+     "dy": 20,
+     "bpos": [
+      860,
+      640
+     ],
+     "bg": [
+      "#4776E6",
+      "#8E54E3"
+     ],
+     "ax": null,
+     "chip": "Comfy Joggers",
+     "badge": "240\nGSM",
+     "badge_col": "#D81B60",
+     "ribbon": "#6A1B9A",
+     "ribbon_text": "Comfort On The Move!",
+     "say": {
+      "en": "Soft joggers, two forty GSM cotton, with ribbed waist and cuffs for a clean fit.",
+      "hi": "मुलायम जॉगर्स, दो सौ चालीस जीएसएम कॉटन, रिब्ड वेस्ट और कफ के साथ।"
+     }
+    },
+    {
+     "colour": "maroon",
+     "bg": [
+      "#FC466B",
+      "#3F5EFB"
+     ],
+     "ax": [
+      255,
+      214,
+      10,
+      255
+     ],
+     "chip": "Pay When It Arrives",
+     "badge": "COD\nAVAILABLE",
+     "badge_col": "#2E7D32",
+     "ribbon": "#B71C1C",
+     "ribbon_text": "Cash On Delivery!",
+     "say": {
+      "en": "Every piece can be customized. And you pay only when it arrives. Cash on Delivery across India.",
+      "hi": "हर पीस कस्टमाइज़ हो सकता है। और पैसे तभी दीजिए जब ऑर्डर पहुंचे। पूरे भारत में कैश ऑन डिलीवरी।"
+     }
+    }
+   ]
   }
  ]
 }

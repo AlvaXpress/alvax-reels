@@ -8,6 +8,9 @@ on:
       dry_run:
         description: 'Only render the video, do not post (1 = yes)'
         default: '0'
+      theme:
+        description: 'Force a reel theme number (0,1,2). Leave empty for the daily rotation'
+        default: ''
       only:
         description: 'fb = post to Facebook only (leave empty for both)'
         default: ''
@@ -42,6 +45,7 @@ jobs:
         env:
           DRY_RUN: ${{ github.event.inputs.dry_run }}
           ONLY: ${{ github.event.inputs.only }}
+          THEME: ${{ github.event.inputs.theme }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}

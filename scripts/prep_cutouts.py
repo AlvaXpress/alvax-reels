@@ -1,10 +1,14 @@
-# One-off: cut the cream background off the 8 hoodie mockups -> designs/cut/<colour>.png (RGBA, 700px)
+# One-off: cut the plain background off mockups -> designs/cut/<name>.png (RGBA). Usage: prep_cutouts.py <srcdir> <outdir>
 import sys, numpy as np
 from PIL import Image, ImageFilter
 from scipy import ndimage as ndi
 src, out = sys.argv[1], sys.argv[2]
-for c in ['black','red','navy-blue','melange-grey','maroon','olive-green','petrol-blue','lavender']:
-    im = Image.open(f'{src}/hoodie-{c}.jpg').convert('RGB'); a = np.asarray(im).astype(int)
+import glob, os
+files = sorted(glob.glob(f'{src}/*.jpg'))
+for fpath in files:
+    c = os.path.basename(fpath)[:-4].replace('hoodie-', '')
+    c = c if c.startswith(('ostee','crew','jogger')) else c
+    im = Image.open(fpath).convert('RGB'); a = np.asarray(im).astype(int)
     bg = np.median(np.concatenate([a[:6].reshape(-1,3), a[-6:].reshape(-1,3), a[:,:6].reshape(-1,3), a[:,-6:].reshape(-1,3)]), axis=0)
     near = np.abs(a - bg).sum(axis=2) < 38
     lab, n = ndi.label(near); edge = set(lab[0]) | set(lab[-1]) | set(lab[:,0]) | set(lab[:,-1]); edge.discard(0)

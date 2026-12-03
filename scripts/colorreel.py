@@ -27,18 +27,20 @@ def backdrop(c1, c2, seed):
         d.polygon([(k * 220, 0), (k * 220 + 70, 0), (k * 220 + 70 + 900, H), (k * 220 + 900, H)], fill=(255, 255, 255, 12))
     d.ellipse((W / 2 - 470, 700 - 470 + 60, W / 2 + 470, 700 + 470 + 60), fill=(255, 255, 255, 46))
     return Image.alpha_composite(im, ov)
-def hoodie_layer(colour, scale_w, ax):
-    h = Image.open(f'designs/cut/{colour}.png').convert('RGBA'); h = h.resize((scale_w, int(h.height * scale_w / h.width)), Image.LANCZOS)
-    if ax:   # AX chest print
-        d = ImageDraw.Draw(h); col = tuple(ax); fnt = f(BI, int(scale_w * 0.17)); w = d.textlength('AX', font=fnt)
-        txt = Image.new('RGBA', h.size, (0, 0, 0, 0)); td = ImageDraw.Draw(txt); td.text((h.width * 0.60 - w / 2, h.height * 0.40), 'AX', font=fnt, fill=col)
-        txt = txt.rotate(-3, center=(h.width * 0.6, h.height * 0.45)); mask = h.split()[3]; txt.putalpha(Image.composite(txt.split()[3], Image.new('L', h.size, 0), mask))
+def hoodie_layer(colour, scale_w, ax, box=None, pos=(0.60, 0.40), asz=0.17):
+    h = Image.open(f'designs/cut/{colour}.png').convert('RGBA')
+    k = min(box[0] / h.width, box[1] / h.height) if box else scale_w / h.width
+    h = h.resize((int(h.width * k), int(h.height * k)), Image.LANCZOS)
+    if ax:   # AX print on the chest
+        d = ImageDraw.Draw(h); fnt = f(BI, int(h.width * asz)); w = d.textlength('AX', font=fnt)
+        txt = Image.new('RGBA', h.size, (0, 0, 0, 0)); td = ImageDraw.Draw(txt); td.text((h.width * pos[0] - w / 2, h.height * pos[1]), 'AX', font=fnt, fill=tuple(ax))
+        txt = txt.rotate(-3, center=(h.width * pos[0], h.height * (pos[1] + 0.05))); mask = h.split()[3]; txt.putalpha(Image.composite(txt.split()[3], Image.new('L', h.size, 0), mask))
         h = Image.alpha_composite(h, txt)
     return h
 def scene(s, i, out):
     pal = s['bg']; im = backdrop(pal[0], pal[1], i + 3); d = ImageDraw.Draw(im)
     # hoodie with shadow
-    hw = s.get('hw', 900); h = hoodie_layer(s['colour'], hw, s.get('ax'))
+    hw = s.get('hw', 900); h = hoodie_layer(s['colour'], hw, s.get('ax'), s.get('box'), s.get('apos', (0.60, 0.40)), s.get('asz', 0.17))
     hx, hy = (W - h.width) // 2, 395 + s.get('dy', 0)
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse((hx + 60, hy + h.height - 70, hx + h.width - 60, hy + h.height + 40), fill=(0, 0, 0, 120))
     im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(26))); im.alpha_composite(h, (hx, hy)); d = ImageDraw.Draw(im)
@@ -62,7 +64,7 @@ def scene(s, i, out):
 def endcard(i, out, pal):
     im = backdrop(pal[0], pal[1], 99); d = ImageDraw.Draw(im)
     center(d, 'ALVAX', 430, f(B, 230), (255, 255, 255), stroke=4, sfill=(0, 0, 0)); d.rectangle((420, 700, 660, 712), fill=(255, 214, 10))
-    center(d, "MEN'S HOODIES  •  TEES", 740, f(B, 46), (255, 255, 255))
+    center(d, "HOODIES  •  TEES  •  JOGGERS", 740, f(B, 46), (255, 255, 255))
     pill(d, (110, 880, 970, 1030), 75, (255, 214, 10)); center(d, 'DM TO ORDER', 905, f(B, 84), (25, 25, 35))
     pill(d, (110, 1070, 970, 1210), 70, (255, 255, 255)); center(d, 'CASH ON DELIVERY', 1098, f(B, 70), (200, 30, 60))
     center(d, 'CUSTOMIZED PRINTS  •  ALL INDIA', 1260, f(B, 44), (255, 255, 255))
