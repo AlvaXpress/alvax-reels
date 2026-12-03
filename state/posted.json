@@ -1,1 +1,8 @@
-[]
+[
+ {
+  "clip": "promo-2026-12-03T07",
+  "at": "2026-12-03T07:32:58.580Z",
+  "ig": "18500801071128467",
+  "fbErr": "https://graph.facebook.com/v21.0/1387217944485830/video_reels -> 403 {\"error\":{\"message\":\"(#200) Subject does not have permission to post videos on this target\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"ADBD9FL2ZfkPtf3pep-mHfc\"}}"
+ }
+]
