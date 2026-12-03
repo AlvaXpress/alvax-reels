@@ -1,0 +1,53 @@
+name: Post AlvaX reel
+on:
+  schedule:
+    - cron: '30 7 * * *'   # 1:00 pm India
+    - cron: '0 14 * * *'   # 7:30 pm India
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only render the video, do not post (1 = yes)'
+        default: '0'
+permissions:
+  contents: write
+concurrency:
+  group: post-reel
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools (font and free voice)
+        run: |
+          sudo apt-get install -y --no-install-recommends fonts-dejavu-core >/dev/null
+          pip install --quiet edge-tts
+      - name: Render and post
+        env:
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: node scripts/post.mjs
+      - name: Save what was posted (also keeps the schedule alive)
+        if: always() && github.event.inputs.dry_run != '1'
+        run: |
+          date -u +%FT%TZ > state/last-run.txt
+          git config user.name "alvax-bot"
+          git config user.email "alvax-bot@users.noreply.github.com"
+          git add state
+          git commit -m "Reel run $(date -u +%F-%H%M)" || true
+          git push || true
+      - name: Keep the video and thumbnail to download
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: latest-reel
+          path: |
+            out/design-reel.mp4
+            out/cover.jpg
+            out/*-final.mp4
+          retention-days: 3
+          if-no-files-found: ignore

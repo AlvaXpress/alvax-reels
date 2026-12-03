@@ -1,0 +1,15 @@
+{
+  "music": "assets/music/funk-it-up.mp3",
+  "musicVolume": 0.16,
+  "voices": { "en": ["en-IN-PrabhatNeural", "+10%"], "hi": ["hi-IN-MadhurNeural", "+15%"] },
+  "scenes": [
+    { "img": "designs/hoodie-black.png", "dark": false, "big": "OVERSIZED HOODIE", "sub": "Heavy cotton. Drop shoulder.", "min": 3.6,
+      "say": { "en": "Meet the AlvaX oversized hoodie. Heavy cotton, drop shoulders, made to be worn all day.", "hi": "AlvaX ओवरसाइज़्ड हुडी। भारी कॉटन, ड्रॉप शोल्डर, पूरे दिन पहनने के लिए।" } },
+    { "img": "designs/hoodie-bone.png", "dark": true, "big": "PICK YOUR COLOUR", "sub": "Black. Bone. Navy.", "min": 3.0,
+      "say": { "en": "Pick your colour. Black, bone or navy.", "hi": "अपना रंग चुनिए। काला, ऑफ व्हाइट या नेवी।" } },
+    { "img": "designs/hoodie-navy.png", "dark": false, "big": "PRINTED TO ORDER", "sub": "Delivered to your door.", "min": 3.0,
+      "say": { "en": "Printed to order and delivered to your door.", "hi": "आपके लिए प्रिंट होकर, सीधे आपके दरवाज़े तक।" } },
+    { "end": true, "min": 3.8,
+      "say": { "en": "Cash on Delivery across India. DM to order.", "hi": "पूरे भारत में कैश ऑन डिलीवरी। ऑर्डर के लिए DM करें।" } }
+  ]
+}
