@@ -1,7 +1,7 @@
 // Builds one rotating promo reel from the hoodie scenes: captions + voice + music + thumbnail.
 // Env: THEME=<index> LANG_REEL=en|hi NOVOICE=1. Writes out/design-reel.mp4, out/cover.jpg, out/design-reel.txt
 import { spawnSync } from 'node:child_process';
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync } from 'node:fs';
 const cfg = JSON.parse(readFileSync('scripts/rotation.json', 'utf8'));
 const brand = JSON.parse(readFileSync('captions.json', 'utf8'));
 const day = Math.floor(Date.now() / 864e5);
@@ -10,7 +10,7 @@ const theme = cfg.themes[ti];
 const LANG = process.env.LANG_REEL || (day % 2 ? 'hi' : 'en');
 const music = cfg.tracks[ti % cfg.tracks.length];
 const FONT = ['/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', '/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf'].find(existsSync);
-const run = (c, a) => { const r = spawnSync(c, a, { encoding: 'utf8' }); if (r.status !== 0) throw new Error(`${c}: ${(r.stderr || '').slice(-500)}`); return r.stdout; };
+const run = (c, a) => { const r = spawnSync(c, a, { encoding: 'utf8' }); if (r.status !== 0) throw new Error(`${c} failed (${r.status} ${r.error || ''}): ${String(r.stderr || '').slice(-400)} ${String(r.stdout || '').slice(-200)}`); return r.stdout; };
 const dur = f => parseFloat(run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]));
 mkdirSync('out/tmp', { recursive: true });
 const [voice, rate] = cfg.voices[LANG];
@@ -22,7 +22,9 @@ scenes.forEach((s, i) => {
   if (haveVoice) {
     vf = `out/tmp/v${i}.mp3`;
     const r = spawnSync('python3', ['-m', 'edge_tts', '--voice', voice, `--rate=${rate}`, '--text', s.say[LANG], '--write-media', vf], { encoding: 'utf8' });
-    if (r.status !== 0) { console.log('Voice unavailable, silent preview. ' + (r.stderr || '').slice(-200)); haveVoice = false; vf = null; }
+    const okFile = existsSync(vf) && statSync(vf).size > 1000;
+    console.log(`voice ${i}: status ${r.status}, file ${okFile ? statSync(vf).size : 'missing'} ${String(r.stderr || '').slice(-200)}`);
+    if (r.status !== 0 || !okFile) { console.log('::warning::Voice unavailable, silent reel.'); haveVoice = false; vf = null; }
     else d = Math.max(d, dur(vf) + 0.6);
   }
   const fr = Math.round(d * 30); const out = `out/tmp/s${i}.mp4`;
