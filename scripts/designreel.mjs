@@ -6,9 +6,11 @@ const cfg = JSON.parse(readFileSync('scripts/rotation.json', 'utf8'));
 cfg.themes = JSON.parse(readFileSync('scripts/reel-themes.json', 'utf8')).themes;
 const brand = JSON.parse(readFileSync('captions.json', 'utf8'));
 const day = Math.floor(Date.now() / 864e5);
-const ti = (process.env.THEME ? Number(process.env.THEME) : day) % cfg.themes.length;
+const nPosted = existsSync('state/posted.json') ? JSON.parse(readFileSync('state/posted.json', 'utf8')).length : day;   // rotate by how many posts went out, so 3 a day never repeat
+const T = JSON.parse(readFileSync('scripts/reel-themes.json', 'utf8')).themes.length;
+const ti = (process.env.THEME ? Number(process.env.THEME) : nPosted) % T;
 const theme = cfg.themes[ti];
-const LANG = process.env.LANG_REEL || (day % 2 ? 'hi' : 'en');
+const LANG = process.env.LANG_REEL || (Math.floor(nPosted / T) % 2 ? 'hi' : 'en');
 const music = cfg.tracks[ti % cfg.tracks.length];
 const FONT = ['/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', '/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf'].find(existsSync);
 const run = (c, a) => { const r = spawnSync(c, a, { encoding: 'utf8' }); if (r.status !== 0) throw new Error(`${c} failed (${r.status} ${r.error || ''}): ${String(r.stdout || "").slice(-160)} ${String(r.stderr || "").slice(-200)}`); return r.stdout; };
