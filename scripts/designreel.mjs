@@ -11,7 +11,7 @@ const theme = cfg.themes[ti];
 const LANG = process.env.LANG_REEL || (day % 2 ? 'hi' : 'en');
 const music = cfg.tracks[ti % cfg.tracks.length];
 const FONT = ['/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', '/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf'].find(existsSync);
-const run = (c, a) => { const r = spawnSync(c, a, { encoding: 'utf8' }); if (r.status !== 0) throw new Error(`${c} failed (${r.status} ${r.error || ''}): ${String(r.stderr || '').slice(-400)} ${String(r.stdout || '').slice(-200)}`); return r.stdout; };
+const run = (c, a) => { const r = spawnSync(c, a, { encoding: 'utf8' }); if (r.status !== 0) throw new Error(`${c} failed (${r.status} ${r.error || ''}): ${String(r.stdout || "").slice(-160)} ${String(r.stderr || "").slice(-200)}`); return r.stdout; };
 const dur = f => parseFloat(run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]));
 mkdirSync('out/tmp', { recursive: true });
 const [voice, rate] = cfg.voices[LANG];
@@ -23,10 +23,10 @@ scenes.forEach((s, i) => {
   let d = s.end ? 4 : 3.4, vf = null;
   if (haveVoice) {
     vf = `out/tmp/v${i}.mp3`;
-    const r = spawnSync('python3', ['-m', 'edge_tts', '--voice', voice, `--rate=${rate}`, '--text', s.say[LANG], '--write-media', vf], { encoding: 'utf8' });
+    const r = spawnSync('python3', ['scripts/tts.py', LANG, voice, rate, vf, s.say[LANG]], { encoding: 'utf8' });
     const okFile = existsSync(vf) && statSync(vf).size > 1000;
-    console.log(`voice ${i}: status ${r.status}, file ${okFile ? statSync(vf).size : 'missing'} ${String(r.stderr || '').slice(-200)}`);
-    if (r.status !== 0 || !okFile) { console.log('::warning::Voice unavailable, silent reel.'); haveVoice = false; vf = null; }
+    console.log(`voice ${i}: status ${r.status}, file ${okFile ? statSync(vf).size : 'missing'} ${String(r.stdout || "").slice(-160)} ${String(r.stderr || "").slice(-200)}`);
+    if (r.status !== 0 || !okFile) { if (process.env.DRY_RUN === '1' || process.env.ALLOW_SILENT === '1') { console.log('::warning::Voice unavailable, silent preview.'); haveVoice = false; vf = null; } else throw new Error('Voice unavailable: not posting a silent reel, next run will retry.'); }
     else d = Math.max(d, dur(vf) + 0.6);
   }
   const fr = Math.round(d * 30); const out = `out/tmp/s${i}.mp4`;
