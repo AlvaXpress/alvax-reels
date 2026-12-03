@@ -31,7 +31,7 @@ scenes.forEach((s, i) => {
     const okFile = existsSync(vf) && statSync(vf).size > 1000;
     console.log(`voice ${i}: status ${r.status}, file ${okFile ? statSync(vf).size : 'missing'} ${String(r.stdout || "").slice(-160)} ${String(r.stderr || "").slice(-200)}`);
     if (r.status !== 0 || !okFile) { if (process.env.DRY_RUN === '1' || process.env.ALLOW_SILENT === '1') { console.log('::warning::Voice unavailable, silent preview.'); haveVoice = false; vf = null; } else throw new Error('Voice unavailable: not posting a silent reel, next run will retry.'); }
-    else d = Math.max(d, dur(vf) + 0.6);
+    else d = Math.max(d, dur(vf) + 0.4);
   }
   const fr = Math.round(d * 30); const out = `out/tmp/s${i}.mp4`;
   const dirs = [`min(1.0+0.07*on/${fr},1.07)`, `max(1.07-0.07*on/${fr},1.0)`];
