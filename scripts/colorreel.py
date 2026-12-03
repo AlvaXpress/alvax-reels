@@ -98,6 +98,9 @@ def endcard(i, out, pal):
     im.convert('RGB').save(f'{out}/scene-{i}.png')
 if __name__ == '__main__':
     themes = json.load(open('scripts/reel-themes.json')); t = themes['themes'][int(sys.argv[1])]; out = sys.argv[2]
-    for i, s in enumerate(t['scenes']): scene(s, i, out)
+    sc = list(t['scenes'])
+    if len(sys.argv) > 3:   # a different hero product + colour as the first scene (thumbnail) on every reel
+        HR = json.load(open('scripts/heroes.json')); sc[0] = HR[int(sys.argv[3]) % len(HR)]
+    for i, s in enumerate(sc): scene(s, i, out)
     endcard(len(t['scenes']), out, t.get('end_bg', ['#1b1464', '#c2185b']))
     print('scenes', len(t['scenes']) + 1)

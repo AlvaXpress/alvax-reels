@@ -1,0 +1,430 @@
+[
+ {
+  "colour": "black",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Hoodie Pullover",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#6A1B9A",
+  "ribbon": "#C2185B",
+  "ribbon_text": "Print Your Style!",
+  "say": {
+   "en": [
+    "Customized hoodie pullover in black. Add your own print."
+   ],
+   "hi": [
+    "ब्लैक हुडी पुलओवर, अपना प्रिंट लगवाइए।"
+   ]
+  }
+ },
+ {
+  "colour": "ostee-olive-green",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Oversized Tees",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#E65100",
+  "ribbon": "#1A237E",
+  "ribbon_text": "Made Just For You!",
+  "say": {
+   "en": [
+    "Customized oversized tee in olive. Your design, printed for you."
+   ],
+   "hi": [
+    "ऑलिव ओवरसाइज़्ड टीशर्ट, आपके डिज़ाइन के साथ।"
+   ]
+  }
+ },
+ {
+  "colour": "acid-black",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Acid Wash Tees",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#1A237E",
+  "ribbon": "#00796B",
+  "ribbon_text": "Your Design, Your Way!",
+  "say": {
+   "en": [
+    "Customized acid wash tee. A vintage look with your print."
+   ],
+   "hi": [
+    "कस्टमाइज़्ड एसिड वॉश टीशर्ट, आपके प्रिंट के साथ।"
+   ]
+  },
+  "box": [
+   900,
+   920
+  ]
+ },
+ {
+  "colour": "jogger-olive",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Joggers",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#C2185B",
+  "ribbon": "#6A1B9A",
+  "ribbon_text": "Wear Your Idea!",
+  "say": {
+   "en": [
+    "Customized joggers in olive. Comfort with your own style."
+   ],
+   "hi": [
+    "ऑलिव जॉगर्स, आराम और आपका अपना स्टाइल।"
+   ]
+  }
+ },
+ {
+  "colour": "navy-blue",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Hoodie Pullover",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#00796B",
+  "ribbon": "#E65100",
+  "ribbon_text": "Print Your Name!",
+  "say": {
+   "en": [
+    "A navy hoodie pullover, customized with your own design."
+   ],
+   "hi": [
+    "नेवी हुडी पुलओवर, आपके अपने डिज़ाइन के साथ।"
+   ]
+  }
+ },
+ {
+  "colour": "ostee-beige",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Oversized Tees",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#6A1B9A",
+  "ribbon": "#C2185B",
+  "ribbon_text": "Print Your Style!",
+  "say": {
+   "en": [
+    "Customized oversized tee in beige. Soft, relaxed, yours."
+   ],
+   "hi": [
+    "बेज ओवरसाइज़्ड टीशर्ट, मुलायम और आपकी अपनी।"
+   ]
+  }
+ },
+ {
+  "colour": "crew-black",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Round Neck Tees",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#E65100",
+  "ribbon": "#1A237E",
+  "ribbon_text": "Made Just For You!",
+  "say": {
+   "en": [
+    "Customized round neck tee in black. A true everyday essential."
+   ],
+   "hi": [
+    "ब्लैक राउंड नेक टीशर्ट, रोज़ के लिए ज़रूरी।"
+   ]
+  }
+ },
+ {
+  "colour": "jogger-black",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Joggers",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#1A237E",
+  "ribbon": "#00796B",
+  "ribbon_text": "Your Design, Your Way!",
+  "say": {
+   "en": [
+    "Black joggers, customized for you. Ribbed waist, soft cotton."
+   ],
+   "hi": [
+    "ब्लैक जॉगर्स, आपके लिए कस्टमाइज़्ड। रिब्ड वेस्ट, मुलायम कॉटन।"
+   ]
+  }
+ },
+ {
+  "colour": "maroon",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Hoodie Pullover",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#C2185B",
+  "ribbon": "#6A1B9A",
+  "ribbon_text": "Wear Your Idea!",
+  "say": {
+   "en": [
+    "Maroon hoodie pullover, with your name or design printed."
+   ],
+   "hi": [
+    "मैरून हुडी पुलओवर, आपके नाम या डिज़ाइन के साथ।"
+   ]
+  }
+ },
+ {
+  "colour": "ostee-royal-blue",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Oversized Tees",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#00796B",
+  "ribbon": "#E65100",
+  "ribbon_text": "Print Your Name!",
+  "say": {
+   "en": [
+    "Customized oversized tee in royal blue. Bold and comfortable."
+   ],
+   "hi": [
+    "रॉयल ब्लू ओवरसाइज़्ड टीशर्ट, बोल्ड और आरामदायक।"
+   ]
+  }
+ },
+ {
+  "colour": "acid-maroon",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Acid Wash Tees",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#6A1B9A",
+  "ribbon": "#C2185B",
+  "ribbon_text": "Print Your Style!",
+  "say": {
+   "en": [
+    "Maroon acid wash tee, customized with your print."
+   ],
+   "hi": [
+    "मैरून एसिड वॉश टीशर्ट, आपके प्रिंट के साथ।"
+   ]
+  },
+  "box": [
+   900,
+   920
+  ]
+ },
+ {
+  "colour": "jogger-navy",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Joggers",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#E65100",
+  "ribbon": "#1A237E",
+  "ribbon_text": "Made Just For You!",
+  "say": {
+   "en": [
+    "Navy joggers, customized and made for comfort."
+   ],
+   "hi": [
+    "नेवी जॉगर्स, कस्टमाइज़्ड और आराम के लिए बने।"
+   ]
+  }
+ },
+ {
+  "colour": "golden-yellow",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Hoodie Pullover",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#1A237E",
+  "ribbon": "#00796B",
+  "ribbon_text": "Your Design, Your Way!",
+  "say": {
+   "en": [
+    "Golden yellow hoodie pullover. Stand out with your own print."
+   ],
+   "hi": [
+    "गोल्डन येलो हुडी पुलओवर। अपने प्रिंट से अलग दिखिए।"
+   ]
+  }
+ },
+ {
+  "colour": "ostee-lavender",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Oversized Tees",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#C2185B",
+  "ribbon": "#6A1B9A",
+  "ribbon_text": "Wear Your Idea!",
+  "say": {
+   "en": [
+    "Customized oversized tee in lavender. Print what you love."
+   ],
+   "hi": [
+    "लैवेंडर ओवरसाइज़्ड टीशर्ट। जो पसंद हो वही प्रिंट कराइए।"
+   ]
+  }
+ },
+ {
+  "colour": "olive-green",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Hoodie Pullover",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#00796B",
+  "ribbon": "#E65100",
+  "ribbon_text": "Print Your Name!",
+  "say": {
+   "en": [
+    "Olive hoodie pullover, printed just the way you want."
+   ],
+   "hi": [
+    "ऑलिव हुडी पुलओवर, बिल्कुल आपकी पसंद से प्रिंट।"
+   ]
+  }
+ },
+ {
+  "colour": "ostee-navy-blue",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Oversized Tees",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#6A1B9A",
+  "ribbon": "#C2185B",
+  "ribbon_text": "Print Your Style!",
+  "say": {
+   "en": [
+    "Navy oversized tee, customized with your own design."
+   ],
+   "hi": [
+    "नेवी ओवरसाइज़्ड टीशर्ट, आपके अपने डिज़ाइन के साथ।"
+   ]
+  }
+ },
+ {
+  "colour": "red",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Hoodie Pullover",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#E65100",
+  "ribbon": "#1A237E",
+  "ribbon_text": "Made Just For You!",
+  "say": {
+   "en": [
+    "Red hoodie pullover. Bold colour, your own print."
+   ],
+   "hi": [
+    "रेड हुडी पुलओवर। बोल्ड रंग, आपका अपना प्रिंट।"
+   ]
+  }
+ },
+ {
+  "colour": "petrol-blue",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Hoodie Pullover",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#1A237E",
+  "ribbon": "#00796B",
+  "ribbon_text": "Your Design, Your Way!",
+  "say": {
+   "en": [
+    "Steel blue hoodie pullover, customized for you."
+   ],
+   "hi": [
+    "स्टील ब्लू हुडी पुलओवर, आपके लिए कस्टमाइज़्ड।"
+   ]
+  }
+ },
+ {
+  "colour": "ostee-maroon",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Oversized Tees",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#C2185B",
+  "ribbon": "#6A1B9A",
+  "ribbon_text": "Wear Your Idea!",
+  "say": {
+   "en": [
+    "Maroon oversized tee. Add your print and make it yours."
+   ],
+   "hi": [
+    "मैरून ओवरसाइज़्ड टीशर्ट। प्रिंट लगवाइए और अपना बनाइए।"
+   ]
+  }
+ },
+ {
+  "colour": "melange-grey",
+  "bg": [
+   "#FFFFFF",
+   "#FFFFFF"
+  ],
+  "ax": null,
+  "chip": "Customized Hoodie Pullover",
+  "badge": "CASH ON\nDELIVERY",
+  "badge_col": "#00796B",
+  "ribbon": "#E65100",
+  "ribbon_text": "Print Your Name!",
+  "say": {
+   "en": [
+    "Grey melange hoodie pullover, customized with your design."
+   ],
+   "hi": [
+    "ग्रे मेलेंज हुडी पुलओवर, आपके डिज़ाइन के साथ।"
+   ]
+  }
+ }
+]

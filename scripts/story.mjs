@@ -11,7 +11,7 @@ const done = existsSync('state/stories.json') ? JSON.parse(readFileSync('state/s
 const n = done.length, ti = (E.THEME ? Number(E.THEME) : n) % themes.length;
 const sceneCount = themes[ti].scenes.length, si = Math.floor(n / themes.length) % sceneCount;
 mkdirSync('out/tmp', { recursive: true });
-run('python3', ['scripts/colorreel.py', String(ti), 'out/tmp']);
+run('python3', ['scripts/colorreel.py', String(ti), 'out/tmp', String(n)]);
 const music = cfg.tracks[(n + 1) % cfg.tracks.length], D = 7;
 run('ffmpeg', ['-v', 'error', '-y', '-loop', '1', '-t', String(D), '-i', `out/tmp/scene-${si}.png`, '-stream_loop', '-1', '-i', music, '-filter_complex',
   `[0:v]scale=1620:2880,zoompan=z='min(1.0+0.06*on/${D * 30},1.06)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=${D * 30}:s=1080x1920:fps=30,format=yuv420p[v];[1:a]volume=0.5,afade=t=in:d=0.3,afade=t=out:st=${D - 0.8}:d=0.8,atrim=0:${D}[a]`,

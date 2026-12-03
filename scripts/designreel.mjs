@@ -18,10 +18,11 @@ const dur = f => parseFloat(run('ffprobe', ['-v', 'error', '-show_entries', 'for
 mkdirSync('out/tmp', { recursive: true });
 const [voice, rate] = cfg.voices[LANG];
 let haveVoice = process.env.NOVOICE !== '1';
+const heroes = JSON.parse(readFileSync('scripts/heroes.json', 'utf8'));
 const vi = Math.floor(nPosted / T);   // a different phrasing each time the theme comes round
 const pick = (v, k) => Array.isArray(v) ? v[k % v.length] : v;
-const scenes = [...theme.scenes, { end: true, say: cfg.endLines }].map(s => ({ ...s, line: pick(s.say[LANG], s.end ? nPosted : vi) }));
-run('python3', ['scripts/colorreel.py', String(ti), 'out/tmp']);
+const scenes = [{ ...theme.scenes[0], ...heroes[nPosted % heroes.length] }, ...theme.scenes.slice(1), { end: true, say: cfg.endLines }].map(s => ({ ...s, line: pick(s.say[LANG], s.end ? nPosted : vi) }));
+run('python3', ['scripts/colorreel.py', String(ti), 'out/tmp', String(nPosted)]);
 const parts = []; const vlist = [];
 scenes.forEach((s, i) => {
   let d = s.end ? 3 : 2.4, vf = null;
