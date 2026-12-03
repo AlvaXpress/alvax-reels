@@ -23,6 +23,14 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core >/dev/null
           pip install --quiet edge-tts
+      - name: Check which token is saved (prints no secrets)
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+        run: |
+          echo "Token owner:"; curl -s "https://graph.facebook.com/v21.0/me?fields=id,name&access_token=$FB_PAGE_TOKEN"; echo
+          echo "Expected page id: $FB_PAGE_ID"
+          echo "Tasks on page:"; curl -s "https://graph.facebook.com/v21.0/$FB_PAGE_ID?fields=name,tasks&access_token=$FB_PAGE_TOKEN"; echo
       - name: Render and post
         env:
           DRY_RUN: ${{ github.event.inputs.dry_run }}
