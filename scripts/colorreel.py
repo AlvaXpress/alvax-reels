@@ -40,8 +40,8 @@ def hoodie_layer(colour, scale_w, ax, box=None, pos=(0.60, 0.40), asz=0.17):
 def scene(s, i, out):
     pal = s['bg']; im = backdrop(pal[0], pal[1], i + 3); d = ImageDraw.Draw(im)
     # hoodie with shadow
-    hw = s.get('hw', 900); h = hoodie_layer(s['colour'], hw, s.get('ax'), s.get('box'), s.get('apos', (0.60, 0.40)), s.get('asz', 0.17))
-    hx, hy = (W - h.width) // 2, 395 + s.get('dy', 0)
+    hw = s.get('hw', 900); h = hoodie_layer(s['colour'], hw, s.get('ax'), s.get('box', (940, 1010)), s.get('apos', (0.5, 0.37)), s.get('asz', 0.15))
+    hx, hy = (W - h.width) // 2, 395 + s.get('dy', 30)
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse((hx + 60, hy + h.height - 70, hx + h.width - 60, hy + h.height + 40), fill=(0, 0, 0, 120))
     im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(26))); im.alpha_composite(h, (hx, hy)); d = ImageDraw.Draw(im)
     # title chip
