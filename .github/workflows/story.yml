@@ -1,12 +1,24 @@
 name: Post AlvaX story
 on:
   schedule:
-    - cron: '30 4 * * *'    # 10:00 am India
-    - cron: '10 5 * * *'    # backup
-    - cron: '30 9 * * *'    # 3:00 pm India
-    - cron: '10 10 * * *'   # backup
-    - cron: '30 13 * * *'   # 7:00 pm India
-    - cron: '10 14 * * *'   # backup
+    - cron: '30 4 * * *'    # 10:00 am India (first try)
+    - cron: '45 4 * * *'    # 10:00 am India (backup try, skipped if already posted)
+    - cron: '0 5 * * *'    # 10:00 am India (backup try, skipped if already posted)
+    - cron: '15 5 * * *'    # 10:00 am India (backup try, skipped if already posted)
+    - cron: '30 5 * * *'    # 10:00 am India (backup try, skipped if already posted)
+    - cron: '50 5 * * *'    # 10:00 am India (backup try, skipped if already posted)
+    - cron: '30 9 * * *'    # 3:00 pm India (first try)
+    - cron: '45 9 * * *'    # 3:00 pm India (backup try, skipped if already posted)
+    - cron: '0 10 * * *'    # 3:00 pm India (backup try, skipped if already posted)
+    - cron: '15 10 * * *'    # 3:00 pm India (backup try, skipped if already posted)
+    - cron: '30 10 * * *'    # 3:00 pm India (backup try, skipped if already posted)
+    - cron: '50 10 * * *'    # 3:00 pm India (backup try, skipped if already posted)
+    - cron: '30 13 * * *'    # 7:00 pm India (first try)
+    - cron: '45 13 * * *'    # 7:00 pm India (backup try, skipped if already posted)
+    - cron: '0 14 * * *'    # 7:00 pm India (backup try, skipped if already posted)
+    - cron: '15 14 * * *'    # 7:00 pm India (backup try, skipped if already posted)
+    - cron: '30 14 * * *'    # 7:00 pm India (backup try, skipped if already posted)
+    - cron: '50 14 * * *'    # 7:00 pm India (backup try, skipped if already posted)
   workflow_dispatch:
     inputs:
       dry_run:
