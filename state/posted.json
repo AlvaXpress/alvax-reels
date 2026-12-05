@@ -98,5 +98,11 @@
   "at": "2026-12-05T13:43:11.427Z",
   "igErr": "https://rupload.facebook.com/ig-api-upload/v27.0/17908653648672398 -> 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "fb": "122107848927562443"
+ },
+ {
+  "clip": "promo-2026-12-05T16",
+  "at": "2026-12-05T16:12:41.740Z",
+  "ig": "18079516679774814",
+  "fb": "122107954101562443"
  }
 ]
